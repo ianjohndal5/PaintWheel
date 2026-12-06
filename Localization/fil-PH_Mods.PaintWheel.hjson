@@ -14,45 +14,45 @@ Keybinds: {
 
 UI: {
 	AutoPreset: Lahat ng dala mo
-	CoatingOff: Pindutin ulit para tanggalin
+	CoatingOff: Pindutin para tanggalin
 	NoPaint: Maglagay ng blocks na walang pintura
 	NoPaintResume: Pinturahan ulit ang blocks
 	NoPaintOn: Walang pintura
 	NoPaintOff: May pintura
-	ScrollHint: Mag-scroll o pindutin ang mga arrow para sa iba pang pintura
-	PaletteHint: Pindutin para magpalit ng palette
-	PaletteScrollHint: Mag-scroll o pindutin ang pangalan para magpalit ng palette
+	ScrollHint: Mag-scroll para sa iba pang pintura
+	PaletteHint: Magpalit ng palette
+	PaletteScrollHint: Mag-scroll para magpalit ng palette
 	Empty: wala nang natira
 	NoPaints: Walang na-load na pintura
-	NoAutoPaint: Hindi napipinturahan ang blocks kapag naka-off ang auto-paint
-	SlotPickPaint: Pindutin ang {0} para piliin ang pinturang ito
-	SlotPickCoating: Pindutin ang {0} para piliin ang coating na ito
+	NoAutoPaint: Walang pintura ang blocks na ilalagay
+	SlotPickPaint: Pindutin ang {0} para pumili
+	SlotPickCoating: Pindutin ang {0} para pumili
 	Disabled: Nagka-error ang Paint Wheel at hindi na nito inilalagay ang pintura mo. Nasa client.log ang detalye.
-	NewPalette: Bagong palette mula sa dala mo
-	DeletePalette: Burahin ang palette na ito
-	EditHint: Pindutin ang kulay para idagdag o tanggalin.
-	AutoPaletteHint: Napupuno ito ng bawat pintura na dala mo. Pindutin ang kulay para idagdag o tanggalin.
+	NewPalette: Bagong palette ng pintura mo
+	DeletePalette: Burahin ang palette
+	EditHint: Pindutin ang kulay para idagdag o tanggalin
+	AutoPaletteHint: Kusang napupuno. Pindutin para idagdag o tanggalin
 	NewPaletteName: Palette
 	ConfirmDelete: Pindutin ulit para burahin
-	PaletteHintNew: Pindutin para sa mga palette
+	PaletteHintNew: Buksan ang mga palette
 	RanOut: Ubos na ang {0}
-	PaintBoth: Pinturahan ang blocks at walls gamit ang alinmang tool
-	PaintBothResume: Bumalik sa isang bahagi bawat tool
+	PaintBoth: Pinturahan ang blocks at walls
+	PaintBothResume: Isang bahagi bawat tool
 	PaintBothOn: Blocks at walls
 	PaintBothOff: Isang bahagi bawat tool
 	NoToolToSwap: Walang {0} na mahahawakan
 	NewEmptyPalette: Bagong palette na walang laman
-	RenamePalette: Palitan ang pangalan ng palette na ito
-	RenameHint: Enter para itago, Escape para kanselahin
+	RenamePalette: Palitan ang pangalan ng palette
+	RenameHint: Enter para i-save, Esc para kanselahin
 	NothingToShow: Walang pinturang mapipili
 	PaintToolNeeded: Kailangan ng paint tool
 
 	Keys: {
-		MouseLeft: kaliwang button ng mouse
-		MouseRight: kanang button ng mouse
-		MouseMiddle: gitnang button ng mouse
-		Mouse4: button 4 ng mouse
-		Mouse5: button 5 ng mouse
+		MouseLeft: left click
+		MouseRight: right click
+		MouseMiddle: middle click
+		Mouse4: Mouse 4
+		Mouse5: Mouse 5
 	}
 
 	Scrape: {
@@ -73,14 +73,7 @@ Configs: {
 
 		Language: {
 			Label: Wika
-			Tooltip:
-				'''
-				Kung anong wika ang gagamitin ng teksto ng mod na ito. Ang Automatic ay sumusunod sa setting ng
-				laro; ang iba ay pinagsasalita ang mod sa wikang iyon kahit ano pa ang wika ng laro. Nasa listahan
-				ang Filipino dahil walang ganoong setting ang Terraria na masusundan.
-				Iniiral kapag nag-save. Ipapakita ng pahinang ito ang sarili nitong mga label sa susunod mong
-				pagbukas.
-				'''
+			Tooltip: Sinusunod ng Automatic ang wika ng laro. Iiral kapag nag-save.
 		}
 
 		Headers: {
@@ -91,64 +84,47 @@ Configs: {
 
 		OpenWithRightClick: {
 			Label: Buksan gamit ang right click
-			Tooltip:
-				'''
-				Kapag may hawak kang paint tool, bubuksan ng right click ang wheel imbes na gamitin ito.
-				I-off kung kailangan ng ibang mod ang right click; gagana pa rin ang keybind.
-				'''
+			Tooltip: Mag-right click gamit ang paint tool para buksan ang wheel. Laging gumagana ang keybind.
 		}
 
 		OpenMode: {
 			Label: Kilos ng right click
-			Tooltip: Kung hawak lang bukas ang pampili, o mananatiling nakabukas hanggang matapos ka.
+			Tooltip: Pindutin nang matagal para pumili, o isang click para iwang bukas.
 		}
 
 		RequirePaintTool: {
 			Label: Kapag may hawak lang na paint tool
-			Tooltip:
-				'''
-				Nililimitahan ang wheel at mga keybind nito sa mga paint tool (at sa hawak na blocks kapag
-				naka-equip ang Paint Sprayer).
-				'''
+			Tooltip: Bubukas lang kapag may hawak na paint tool, o blocks kapag may Paint Sprayer.
 		}
 
 		PlaySounds: {
 			Label: Magpatugtog ng tunog
-			Tooltip: May maliit na tunog sa paglipat-lipat ng kulay, at tunog sa pagpili.
+			Tooltip: May tunog sa paglipat-lipat ng kulay at sa pagpili.
 		}
 
 		Layout: {
 			Label: Hugis ng pampili
-			Tooltip:
-				'''
-				Bilog na hanay ng kulay sa paligid ng cursor, hanay ng mga guhit sa tabi nito,
-				o grid ng lahat ng kulay nang sabay-sabay.
-				'''
+			Tooltip: Bilog, hanay, o grid ng lahat ng kulay.
 		}
 
 		Appearance: {
 			Label: Laki at itsura
-			Tooltip: Kung gaano kalaki ang pampili at kung ano ang ipinapakita nito.
+			Tooltip: Laki at itsura ng pampili.
 		}
 
 		Supply: {
 			Label: Pagpapakita ng natitira
-			Tooltip: Kung paano ipinapakita ng kulay kung ilan pa ang natitirang pintura.
+			Tooltip: Paano ipinapakita ng kulay na paubos na ang pintura.
 		}
 
 		Advanced: {
 			Label: Advanced
-			Tooltip: Kilos ng pagpipintura, mga coating, at ang paraan kung sakaling may kaaway na mod.
+			Tooltip: Kilos ng pagpipintura at compatibility sa ibang mod.
 		}
 
 		Presets: {
 			Label: Mga palette
-			Tooltip:
-				'''
-				Mga nakasave na palette. Pindutin ang gitna ng wheel o ang pangalan ng palette sa itaas nito para buksan
-				ang palette board, kung saan ka lilipat ng palette at babaguhin ang mga kulay nito. Laging may isang
-				palette na kusang napupuno ng lahat ng dala mo.
-				'''
+			Tooltip: Mga nakasave na palette. Mababago rin mula sa gitna ng wheel.
 		}
 	}
 
@@ -163,101 +139,72 @@ Configs: {
 
 		ShowItemIcons: {
 			Label: Ipakita ang sprite ng item
-			Tooltip:
-				'''
-				Iginuguhit ang lata ng pintura sa ibabaw ng kulay nito. Naka-off bilang default: ang kulay mismo ang
-				pinipili mo.
-				'''
+			Tooltip: Iguhit ang lata ng pintura sa bawat kulay.
 		}
 
 		ShowBackgroundPanel: {
 			Label: Iguhit ang panel sa likod
-			Tooltip:
-				'''
-				Naka-off bilang default: mas malinaw ang mga kulay kapag diretso sa mundo. I-on para sa karaniwang
-				malabong panel ng Terraria sa likod nila.
-				'''
+			Tooltip: Iguhit ang panel sa likod ng mga kulay.
 		}
 
 		ShowQuickKeys: {
 			Label: Ipakita ang number keys sa mga kulay
-			Tooltip:
-				'''
-				Habang bukas ang wheel, pinipili ng number keys ang unang sampung kulay sa halip na ang
-				hotbar. Ipinapakita nito kung aling key ang pumipili ng alin, gaya ng sa hotbar.
-				'''
+			Tooltip: Ipakita kung aling number key ang pumipili ng bawat kulay.
 		}
 
 		ShowStackCounts: {
 			Label: Ipakita ang dami
-			Tooltip: Kung gaano karami ang dala mo sa bawat pintura, sa kulay nito - kung saan ipinapakita ng slot ang stack.
+			Tooltip: Ipakita kung ilan ang dala mo sa bawat pintura.
 		}
 
 		ShowCursorReadout: {
 			Label: Ipakita ang pintura mo sa tabi ng cursor
-			Tooltip:
-				'''
-				Maliit na marka sa tabi ng cursor kung saan walang ipinapakita ang laro: ang pinturang makukuha ng
-				block mula sa Paint Sprayer, ang switch ng blocks at walls sa brush o roller, at ang kinukuha ng scraper.
-				'''
+			Tooltip: Ipinapakita sa tabi ng cursor ang pintura ng Sprayer, blocks at walls, at scrape mode.
 		}
 
 		WheelRadius: {
 			Label: Radius ng wheel
-			Tooltip:
-				'''
-				Layo ng cursor sa mga kulay, sa pixel. Ito ang pinakamaliit na halaga: lumalaki ang buong bilog
-				hanggang hindi na magdikit ang mga kulay.
-				'''
+			Tooltip: Pinakamaliit na layo ng cursor sa mga kulay. Lumalaki ang buong bilog.
 		}
 
 		SwatchSize: {
 			Label: Laki ng kulay
-			Tooltip: Diyametro ng bawat bilog na kulay, sa pixel.
+			Tooltip: Diyametro ng bawat kulay, sa pixel.
 		}
 
 		DeadZoneRadius: {
 			Label: Dead zone sa gitna
-			Tooltip: Ang pagbitaw sa loob ng radius na ito ay kanselado, at mananatili ang dati mong pintura.
+			Tooltip: Kanselado kapag binitawan sa loob ng radius na ito.
 		}
 
 		MaxSwatches: {
 			Label: Kulay bawat bilog
-			Tooltip:
-				'''
-				Higit sa labindalawa, mahirap nang tamaan sa isang galaw, kaya labindalawa ang hangganan. Ang sobra
-				ay pupunta sa susunod na pahina imbes na mawala.
-				'''
+			Tooltip: Hanggang 12. Ang sobra ay nasa susunod na pahina.
 		}
 
 		OpenAnimationTicks: {
 			Label: Haba ng animation sa pagbukas
-			Tooltip:
-				'''
-				Gaano katagal bumukas ang wheel, sa ticks: 60 ay isang segundo, 0 ay agad-agad.
-				Ang paglipat ng pahina o palette ay kalahating mas matagal pa.
-				Panatilihing maikli, kung hindi ay mabagal ang pakiramdam.
-				'''
+			Tooltip: Sa ticks: 60 ay isang segundo, 0 ay agad-agad.
 		}
 
 		BarCellWidth: {
 			Label: Lapad ng guhit
-			Tooltip: Lapad ng bawat guhit ng kulay sa bar.
+			Tooltip: Lapad ng bawat guhit ng kulay.
 		}
 
 		BarCellHeight: {
 			Label: Taas ng guhit
-			Tooltip: Taas ng bawat guhit. Mas madaling tamaan ang mas makakapal na guhit.
+			Tooltip: Taas ng bawat guhit ng kulay.
 		}
 
 		BarSwatchesPerPage: {
 			Label: Guhit bawat pahina
-			Tooltip: Ilang kulay ang kasya sa isang pahina ng bar bago gamitin ang mga arrow.
+			Tooltip: Ilang kulay bawat pahina bago ang mga arrow.
 		}
 
 		PaletteBoardSize: {
 			Label: Laki ng board
-			Tooltip: Laki ng palette board na bumubukas mula sa gitna ng wheel, sa porsiyento. Malinaw ang pixel art nito sa 50, 100 at 150.
+			Tooltip: Sa porsiyento. Malinaw sa 50, 100 at 150.
 		}
 	}
 
@@ -266,42 +213,27 @@ Configs: {
 
 		FadeStartStack: {
 			Label: Nagsisimulang lumabo sa
-			Tooltip:
-				'''
-				Dami ng stack kung saan itinuturing na puno ang isang kulay. Sa ilalim nito ay lumalabo ito at
-				nauubos ang singsing nito. Binibilang sa lahat ng slot, kaya tama pa rin ang dalawang kalahating
-				stack.
-				'''
+			Tooltip: Lumalabo ang kulay kapag mas mababa sa stack na ito, kasama ang lahat ng slot.
 		}
 
 		MinimumSwatchOpacity: {
 			Label: Pinakamababang opacity
-			Tooltip: Gaano kalabo ang pinapayagan sa kulay na halos ubos na.
+			Tooltip: Gaano kalabo ang kulay na halos ubos na.
 		}
 
 		ShowDepletionRing: {
 			Label: Singsing kapag kaunti na
-			Tooltip:
-				'''
-				Singsing ng maliliit na tuldok sa paligid ng kulay na unti-unting nauubos kasabay ng pintura.
-				Lumalabas lang ito kapag bumaba ang stack sa ilalim ng Nagsisimulang lumabo sa, para manatiling
-				malinis ang wheel kapag puno ang lahat. Itaas ang halagang iyon nang lampas sa karaniwan mong stack
-				para makita ito sa bawat kulay.
-				'''
+			Tooltip: Singsing ng mga tuldok na nauubos habang paubos ang pintura.
 		}
 
 		DepletionRingSegments: {
 			Label: Bilang ng tuldok sa singsing
-			Tooltip: Ilang tuldok ang nasa singsing. Bagay sa pixel art ang hiwa-hiwalay na tuldok.
+			Tooltip: Ilang tuldok ang nasa singsing.
 		}
 
 		HideEmptySwatches: {
 			Label: Itago ang ubos nang kulay
-			Tooltip:
-				'''
-				Naka-off bilang default: nananatili sa pwesto ang ubos nang kulay para hindi gumalaw ang wheel sa
-				ilalim ng kamay mo habang nagtatayo. I-on para tanggalin na lang sila.
-				'''
+			Tooltip: Itago ang ubos nang pintura. Kapag naka-off, hindi gagalaw ang ayos.
 		}
 	}
 
@@ -310,44 +242,27 @@ Configs: {
 
 		OverrideMode: {
 			Label: Paraan ng pagpili ng pintura
-			Tooltip:
-				'''
-				Kung paano ipinipilit ng mod ang piniling kulay mo sa code ng laro.
-				Ang Detour ang default at hindi nito ginagalaw ang inventory mo.
-				'''
+			Tooltip: Paano inilalapat ang pinili mo. Gamitin ang Detour maliban kung may kaaway na mod.
 		}
 
 		FallBackToAnyPaintWhenEmpty: {
 			Label: Gumamit ng ibang pintura kapag ubos na
-			Tooltip:
-				'''
-				Naka-off bilang default. Kapag naubos ang piniling pintura, hihinto ang pagpipintura imbes na
-				tahimik na gumamit ng ibang kulay.
-				'''
+			Tooltip: Kapag naubos ang pintura mo, gagamit ng iba imbes na huminto.
 		}
 
 		ShowCoatingRow: {
 			Label: Ipakita ang hanay ng coating
-			Tooltip: Isang hanay sa ilalim ng wheel para sa Illuminant at Echo coating, kasama ang pang-off.
+			Tooltip: Ipakita ang mga button ng Illuminant at Echo.
 		}
 
 		AutoPaintPlacedTiles: {
 			Label: Pinturahan ang blocks habang inilalagay
-			Tooltip:
-				'''
-				Naka-off bilang default, dahil trabaho ito ng Paint Sprayer na binibili mo bilang accessory. Kapag
-				naka-on, bawat block at wall na ilalagay mo ay may kulay mo na at gumagamit ng pintura gaya ng dati;
-				ang icon ng Paint Sprayer sa builder toggles ang mag-o-off nito ulit.
-				'''
+			Tooltip: Pinturahan ang blocks habang inilalagay, gaya ng Paint Sprayer.
 		}
 
 		SmartCoating: {
 			Label: Matalinong sunod-sunod na coating
-			Tooltip:
-				'''
-				Kapag may piniling pintura at coating, ilalagay muna ang kulang pa sa target, kaya sa isang
-				pagpindot lang ay pareho nang mailalagay. Kapag naka-off, laging una ang coating.
-				'''
+			Tooltip: Ilalagay kung alin sa pintura o coating ang kulang pa sa target.
 		}
 	}
 
@@ -356,12 +271,12 @@ Configs: {
 
 		Name: {
 			Label: Pangalan
-			Tooltip: Lumalabas sa ibabaw ng wheel habang pinili ang palette na ito.
+			Tooltip: Lumalabas sa ibabaw ng wheel.
 		}
 
 		Paints: {
 			Label: Mga pintura
-			Tooltip: Pindutin ang kulay para idagdag o tanggalin. Ang numero ay pwesto nito sa bilog.
+			Tooltip: Pindutin para idagdag o tanggalin. Ang numero ay pwesto nito sa bilog.
 		}
 	}
 
@@ -370,21 +285,17 @@ Configs: {
 
 		Wheel: {
 			Label: Wheel
-			Tooltip: Mga kulay na nakabilog sa paligid ng cursor, pipiliin sa pamamagitan ng galaw papunta rito.
+			Tooltip: Bilog sa paligid ng cursor. Igalaw para pumili.
 		}
 
 		Bar: {
 			Label: Bar
-			Tooltip: Mga kulay na nakahanay sa tabi ng cursor, pipiliin sa pamamagitan ng pagbaba rito.
+			Tooltip: Hanay sa tabi ng cursor. Igalaw pababa para pumili.
 		}
 
 		Grid: {
 			Label: Grid
-			Tooltip:
-				'''
-				Lahat ng kulay nakahanay sa ilalim ng cursor. Walang nakatago, kaya hindi na kailangang mag-page ang
-				buong palette.
-				'''
+			Tooltip: Lahat ng kulay nang sabay, walang pahina.
 		}
 	}
 
@@ -393,22 +304,12 @@ Configs: {
 
 		Hold: {
 			Label: Pindutin nang matagal
-			Tooltip:
-				'''
-				Pindutin nang matagal ang right click, igalaw papunta sa kulay, bitawan para piliin. Walang natitira
-				sa screen at walang kailangang isara.
-				'''
+			Tooltip: Pindutin nang matagal ang right click, igalaw, bitawan.
 		}
 
 		Click: {
 			Label: Isang click para buksan
-			Tooltip:
-				'''
-				Isang right click lang at mananatiling bukas ang pampili, hindi na kailangang hawakan. Ang pagpindot
-				sa kulay o sa opsyon ng scrape ang pipili at magsasara; ang mga coating, palette at ang button ng
-				scraper ay iniiwang bukas para makapag-set ka ng marami nang sabay. Right click ulit o Escape para
-				isara.
-				'''
+			Tooltip: Bukas hanggang pumili ka ng kulay o mag-right click ulit.
 		}
 	}
 
@@ -417,20 +318,12 @@ Configs: {
 
 		Detour: {
 			Label: Detour (inirerekomenda)
-			Tooltip:
-				'''
-				Hinaharang nito ang paghahanap ng laro na siya ring pumipili at umuubos ng pintura, kaya hindi
-				magkakaiba ang kulay na nailagay at ang stack na nagamit. Hindi kailanman inaayos ang inventory mo.
-				'''
+			Tooltip: Hindi ginagalaw ang inventory mo.
 		}
 
 		InventorySwap: {
 			Label: Inventory swap (pamalit)
-			Tooltip:
-				'''
-				Ipinapalit ang stack mo sa slot na pipiliin sana ng laro sa napakaikling sandali, tapos ibinabalik
-				agad. Gamitin lang ito kung may ibang mod na sumasalungat sa Detour.
-				'''
+			Tooltip: Saglit na ipinapalit ang stacks. Gamitin lang kung sinisira ng mod ang Detour.
 		}
 	}
 

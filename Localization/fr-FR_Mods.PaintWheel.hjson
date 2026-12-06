@@ -14,45 +14,45 @@ Keybinds: {
 
 UI: {
 	AutoPreset: Tout ce que vous avez
-	CoatingOff: Cliquez à nouveau pour le retirer
+	CoatingOff: Cliquez pour le retirer
 	NoPaint: Poser les blocs sans peinture
 	NoPaintResume: Repeindre les blocs
 	NoPaintOn: Sans peinture
 	NoPaintOff: Peint
-	ScrollHint: Molette ou flèches pour voir plus de peintures
-	PaletteHint: Cliquez pour changer de palette
-	PaletteScrollHint: Molette ou clic sur le nom pour changer de palette
+	ScrollHint: Molette pour plus de peintures
+	PaletteHint: Changer de palette
+	PaletteScrollHint: Molette pour changer de palette
 	Empty: épuisée
 	NoPaints: Aucune peinture chargée
-	NoAutoPaint: Les blocs ne sont peints que si la peinture automatique est active
-	SlotPickPaint: Appuyez sur {0} pour choisir cette peinture
-	SlotPickCoating: Appuyez sur {0} pour choisir ce revêtement
+	NoAutoPaint: Les blocs posés restent sans peinture
+	SlotPickPaint: "{0} pour choisir"
+	SlotPickCoating: "{0} pour choisir"
 	Disabled: Paint Wheel a rencontré une erreur et n'applique plus votre peinture. Détails dans client.log.
 	NewPalette: Nouvelle palette avec vos peintures
-	DeletePalette: Supprimer cette palette
-	EditHint: Cliquez une couleur pour l'ajouter ou la retirer.
-	AutoPaletteHint: Se remplit de toutes les peintures que vous avez. Cliquez une couleur pour l'ajouter ou la retirer.
+	DeletePalette: Supprimer la palette
+	EditHint: Cliquez pour ajouter ou retirer une couleur
+	AutoPaletteHint: Remplie automatiquement. Cliquez pour ajouter ou retirer
 	NewPaletteName: Palette
 	ConfirmDelete: Cliquez encore pour supprimer
-	PaletteHintNew: Cliquez pour voir les palettes
+	PaletteHintNew: Ouvrir les palettes
 	RanOut: Plus de {0}
-	PaintBoth: Peindre blocs et murs avec l'un ou l'autre outil
-	PaintBothResume: Revenir à une moitié par outil
+	PaintBoth: Peindre blocs et murs
+	PaintBothResume: Peindre une moitié par outil
 	PaintBothOn: Blocs et murs
 	PaintBothOff: Une moitié par outil
 	NoToolToSwap: Aucun {0} à tenir
 	NewEmptyPalette: Nouvelle palette vide
-	RenamePalette: Renommer cette palette
-	RenameHint: Entrée pour garder, Échap pour annuler
+	RenamePalette: Renommer la palette
+	RenameHint: Entrée valide, Échap annule
 	NothingToShow: Aucune peinture à choisir
 	PaintToolNeeded: Outil de peinture requis
 
 	Keys: {
-		MouseLeft: le bouton gauche de la souris
-		MouseRight: le bouton droit de la souris
-		MouseMiddle: le bouton central de la souris
-		Mouse4: le bouton 4 de la souris
-		Mouse5: le bouton 5 de la souris
+		MouseLeft: Clic gauche
+		MouseRight: Clic droit
+		MouseMiddle: Clic molette
+		Mouse4: Souris 4
+		Mouse5: Souris 5
 	}
 
 	Scrape: {
@@ -73,13 +73,7 @@ Configs: {
 
 		Language: {
 			Label: Langue
-			Tooltip:
-				'''
-				La langue du texte de ce mod. Automatique suit le réglage du jeu ; les autres font parler le mod
-				dans cette langue quel que soit le réglage du jeu. Le filipino est dans la liste parce que
-				Terraria ne propose pas cette langue.
-				Prend effet à l'enregistrement. Cette page réaffiche ses libellés à la prochaine ouverture.
-				'''
+			Tooltip: Automatique suit la langue du jeu. Prend effet à l'enregistrement.
 		}
 
 		Headers: {
@@ -90,64 +84,47 @@ Configs: {
 
 		OpenWithRightClick: {
 			Label: Ouvrir au clic droit
-			Tooltip:
-				'''
-				Un clic droit avec un outil de peinture ouvre la roue au lieu de s'en servir.
-				Désactivez si un autre mod a besoin du clic droit ; le raccourci clavier reste.
-				'''
+			Tooltip: Un clic droit avec un outil de peinture ouvre la roue. Le raccourci clavier marche toujours.
 		}
 
 		OpenMode: {
 			Label: Comportement du clic droit
-			Tooltip: Le sélecteur reste ouvert tant que vous maintenez, ou reste affiché jusqu'à ce que vous ayez fini.
+			Tooltip: Maintenez pour choisir, ou cliquez une fois pour le laisser ouvert.
 		}
 
 		RequirePaintTool: {
 			Label: Seulement avec un outil de peinture
-			Tooltip:
-				'''
-				Limite la roue et ses raccourcis aux outils de peinture (et aux blocs en main quand le
-				pulvérisateur de peinture est équipé).
-				'''
+			Tooltip: Seulement avec un outil de peinture en main, ou des blocs avec le pulvérisateur de peinture.
 		}
 
 		PlaySounds: {
 			Label: Jouer les sons
-			Tooltip: Un tic en passant d'une couleur à l'autre, et un son à la validation.
+			Tooltip: Des tics en parcourant les couleurs, un son à la sélection.
 		}
 
 		Layout: {
 			Label: Forme du sélecteur
-			Tooltip:
-				'''
-				Un anneau de couleurs autour du curseur, une colonne de bandes à côté,
-				ou une grille de toutes les couleurs à la fois.
-				'''
+			Tooltip: Un anneau, une colonne ou une grille de toutes les couleurs.
 		}
 
 		Appearance: {
 			Label: Tailles et apparence
-			Tooltip: La taille du sélecteur et ce qu'il affiche.
+			Tooltip: Taille et apparence du sélecteur.
 		}
 
 		Supply: {
 			Label: Indicateur de stock
-			Tooltip: Comment une pastille montre ce qu'il vous reste de cette peinture.
+			Tooltip: Comment les pastilles montrent une peinture qui s'épuise.
 		}
 
 		Advanced: {
 			Label: Avancé
-			Tooltip: Comportement de la peinture, revêtements et solution de repli en cas de conflit.
+			Tooltip: Comportement de la peinture et compatibilité des mods.
 		}
 
 		Presets: {
 			Label: Palettes
-			Tooltip:
-				'''
-				Palettes enregistrées. Cliquez au centre de la roue ou sur le nom de la palette au-dessus pour ouvrir le
-				tableau des palettes, où vous passez de l'une à l'autre et modifiez leurs couleurs. Une palette se
-				remplit toujours automatiquement avec tout ce que vous portez.
-				'''
+			Tooltip: Palettes enregistrées. Modifiables aussi depuis le centre de la roue.
 		}
 	}
 
@@ -162,101 +139,72 @@ Configs: {
 
 		ShowItemIcons: {
 			Label: Afficher les sprites
-			Tooltip:
-				'''
-				Dessine le sprite du pot par-dessus sa couleur. Désactivé par défaut : c'est la couleur
-				elle-même que vous choisissez.
-				'''
+			Tooltip: Dessine le sprite du pot sur chaque pastille.
 		}
 
 		ShowBackgroundPanel: {
 			Label: Dessiner le fond
-			Tooltip:
-				'''
-				Désactivé par défaut : les couleurs se lisent mieux directement sur le monde. Activez pour
-				le panneau translucide habituel de Terraria derrière elles.
-				'''
+			Tooltip: Dessine un panneau derrière les pastilles.
 		}
 
 		ShowQuickKeys: {
 			Label: Afficher les touches numériques sur les pastilles
-			Tooltip:
-				'''
-				Tant que la roue est ouverte, les touches numériques choisissent les dix premières pastilles
-				au lieu de la barre d'accès rapide. Ceci montre quelle touche choisit quoi, comme la barre.
-				'''
+			Tooltip: Montre quelle touche numérique choisit chaque pastille.
 		}
 
 		ShowStackCounts: {
 			Label: Afficher les quantités
-			Tooltip: Combien vous portez de chaque peinture, sur sa pastille, là où un emplacement montre sa pile.
+			Tooltip: Montre combien vous portez de chaque peinture.
 		}
 
 		ShowCursorReadout: {
 			Label: Afficher votre peinture près du curseur
-			Tooltip:
-				'''
-				Une petite marque près du curseur là où le jeu n'affiche rien : la peinture qu'un bloc posé reçoit
-				du pulvérisateur, l'interrupteur blocs et murs du pinceau ou du rouleau, et ce que prend le grattoir.
-				'''
+			Tooltip: Affiche près du curseur : peinture du pulvérisateur, blocs et murs, mode grattoir.
 		}
 
 		WheelRadius: {
 			Label: Rayon de la roue
-			Tooltip:
-				'''
-				Distance entre le curseur et les couleurs, en pixels. Traité comme un minimum : un anneau
-				plein s'élargit autant qu'il le faut pour que les pastilles ne se touchent pas.
-				'''
+			Tooltip: Distance minimale entre le curseur et les pastilles. Les anneaux pleins s'élargissent.
 		}
 
 		SwatchSize: {
 			Label: Taille des pastilles
-			Tooltip: Diamètre de chaque pastille de couleur, en pixels.
+			Tooltip: Diamètre des pastilles, en pixels.
 		}
 
 		DeadZoneRadius: {
 			Label: Zone morte centrale
-			Tooltip: Relâcher dans ce rayon annule et garde la peinture que vous aviez déjà.
+			Tooltip: Relâcher dans ce rayon annule.
 		}
 
 		MaxSwatches: {
 			Label: Couleurs par anneau
-			Tooltip:
-				'''
-				Au-delà de douze, le geste devient imprécis : douze est donc la limite. Le reste passe à
-				la page suivante au lieu d'être ignoré.
-				'''
+			Tooltip: Maximum 12. Le reste passe à la page suivante.
 		}
 
 		OpenAnimationTicks: {
 			Label: Durée de l'animation
-			Tooltip:
-				'''
-				Le temps que met la roue à se déployer, en ticks : 60 font une seconde, 0 est instantané.
-				Changer de page ou de palette prend moitié plus de temps.
-				Gardez-le court, sinon elle paraît lente.
-				'''
+			Tooltip: En ticks : 60 font une seconde, 0 est instantané.
 		}
 
 		BarCellWidth: {
 			Label: Largeur des bandes
-			Tooltip: Largeur de chaque bande de couleur dans la barre.
+			Tooltip: Largeur de chaque bande de couleur.
 		}
 
 		BarCellHeight: {
 			Label: Hauteur des bandes
-			Tooltip: Hauteur de chaque bande. Les bandes hautes sont plus faciles à atteindre.
+			Tooltip: Hauteur de chaque bande de couleur.
 		}
 
 		BarSwatchesPerPage: {
 			Label: Bandes par page
-			Tooltip: Combien de couleurs tiennent sur une page de la barre avant les flèches.
+			Tooltip: Couleurs par page avant les flèches.
 		}
 
 		PaletteBoardSize: {
 			Label: Taille du tableau
-			Tooltip: Taille du tableau des palettes qui s'ouvre au centre de la roue, en pourcentage. À 50, 100 et 150, son pixel art reste net.
+			Tooltip: En pourcentage. À 50, 100 et 150, il reste net.
 		}
 	}
 
@@ -265,42 +213,27 @@ Configs: {
 
 		FadeStartStack: {
 			Label: Estompage à partir de
-			Tooltip:
-				'''
-				Taille de pile à partir de laquelle une couleur est considérée comme pleine. En dessous,
-				elle s'estompe et son anneau se vide. Comptée sur toutes vos cases, pour que deux demi-piles
-				soient justes.
-				'''
+			Tooltip: Les pastilles s'estompent sous cette pile, toutes cases comptées.
 		}
 
 		MinimumSwatchOpacity: {
 			Label: Opacité minimale
-			Tooltip: À quel point une couleur presque épuisée peut pâlir.
+			Tooltip: À quel point une couleur presque vide peut pâlir.
 		}
 
 		ShowDepletionRing: {
 			Label: Anneau de stock faible
-			Tooltip:
-				'''
-				Un anneau de points autour d'une couleur, qui se vide à mesure qu'elle s'épuise. Il
-				n'apparaît qu'une fois la pile descendue sous Estompage à partir de, pour qu'une roue de
-				piles pleines reste lisible. Montez cette valeur au-dessus de vos piles habituelles pour
-				le voir partout.
-				'''
+			Tooltip: Un anneau de points qui se vide quand une peinture s'épuise.
 		}
 
 		DepletionRingSegments: {
 			Label: Points de l'anneau
-			Tooltip: Nombre de points dans l'anneau. Des points distincts collent au style pixel art.
+			Tooltip: Nombre de points dans l'anneau.
 		}
 
 		HideEmptySwatches: {
 			Label: Masquer les couleurs épuisées
-			Tooltip:
-				'''
-				Désactivé par défaut : une couleur épuisée garde sa place, pour que la roue ne bouge pas
-				sous votre main en pleine construction. Activez pour les retirer.
-				'''
+			Tooltip: Masque les peintures épuisées. Désactivé, la disposition reste stable.
 		}
 	}
 
@@ -309,44 +242,27 @@ Configs: {
 
 		OverrideMode: {
 			Label: Méthode de sélection
-			Tooltip:
-				'''
-				Comment le mod impose votre couleur au code de peinture du jeu.
-				Le détournement est la valeur par défaut et ne touche jamais votre inventaire.
-				'''
+			Tooltip: Comment votre choix est appliqué. Gardez Détournement sauf conflit de mod.
 		}
 
 		FallBackToAnyPaintWhenEmpty: {
 			Label: Utiliser une autre peinture si épuisée
-			Tooltip:
-				'''
-				Désactivé par défaut. Quand votre couleur est épuisée, la peinture s'arrête au lieu de
-				dépenser discrètement une autre couleur.
-				'''
+			Tooltip: Quand votre peinture est épuisée, en utiliser une autre au lieu de s'arrêter.
 		}
 
 		ShowCoatingRow: {
 			Label: Afficher la rangée de revêtements
-			Tooltip: Une rangée sous la roue pour les revêtements Illuminant et Écho, avec un bouton d'arrêt.
+			Tooltip: Affiche les boutons Illuminant et Écho.
 		}
 
 		AutoPaintPlacedTiles: {
 			Label: Peindre les blocs à la pose
-			Tooltip:
-				'''
-				Désactivé par défaut, car c'est le rôle du pulvérisateur de peinture, un accessoire qui
-				s'achète. Activé, chaque bloc et chaque mur posé prend votre couleur et consomme de la
-				peinture normalement ; l'icône du pulvérisateur dans les options de construction le coupe.
-				'''
+			Tooltip: Peint les blocs à la pose, comme le pulvérisateur de peinture.
 		}
 
 		SmartCoating: {
 			Label: Ordre intelligent du revêtement
-			Tooltip:
-				'''
-				Avec une couleur et un revêtement choisis, applique celui qui manque encore à la cible,
-				pour que maintenir le clic pose les deux. Désactivé, le revêtement passe toujours d'abord.
-				'''
+			Tooltip: Applique la peinture ou le revêtement qui manque encore à la cible.
 		}
 	}
 
@@ -355,12 +271,12 @@ Configs: {
 
 		Name: {
 			Label: Nom
-			Tooltip: Affiché au-dessus de la roue tant que cette palette est choisie.
+			Tooltip: Affiché au-dessus de la roue.
 		}
 
 		Paints: {
 			Label: Peintures
-			Tooltip: Cliquez une couleur pour l'ajouter ou la retirer. Le nombre est sa place dans l'anneau.
+			Tooltip: Cliquez pour ajouter ou retirer. Le nombre est sa place dans l'anneau.
 		}
 	}
 
@@ -369,17 +285,17 @@ Configs: {
 
 		Wheel: {
 			Label: Roue
-			Tooltip: Couleurs en anneau autour du curseur, choisies d'un geste dans leur direction.
+			Tooltip: Un anneau autour du curseur. Choisissez d'un geste.
 		}
 
 		Bar: {
 			Label: Barre
-			Tooltip: Couleurs empilées en colonne à côté du curseur, choisies en la parcourant.
+			Tooltip: Une colonne à côté du curseur. Choisissez en la parcourant.
 		}
 
 		Grid: {
 			Label: Grille
-			Tooltip: Toutes les couleurs en rangées sous le curseur. Rien n'est caché, une palette complète n'a donc pas de pages.
+			Tooltip: Toutes les couleurs à la fois, sans pages.
 		}
 	}
 
@@ -388,21 +304,12 @@ Configs: {
 
 		Hold: {
 			Label: Maintenir pour ouvrir
-			Tooltip:
-				'''
-				Maintenez le clic droit, allez vers une couleur, relâchez pour choisir. Rien ne reste à
-				l'écran et rien n'est à refermer.
-				'''
+			Tooltip: Maintenez le clic droit, glissez, relâchez.
 		}
 
 		Click: {
 			Label: Cliquer pour ouvrir
-			Tooltip:
-				'''
-				Un clic droit laisse le sélecteur affiché, sans maintenir. Cliquer une couleur ou une option de
-				grattage la choisit et referme ; revêtements, palettes et le bouton du grattoir le laissent ouvert
-				pour enchaîner plusieurs réglages. Reclic droit ou Échap le referment.
-				'''
+			Tooltip: Reste ouvert jusqu'à un choix de couleur ou un autre clic droit.
 		}
 	}
 
@@ -411,20 +318,12 @@ Configs: {
 
 		Detour: {
 			Label: Détournement (recommandé)
-			Tooltip:
-				'''
-				Intercepte la recherche du jeu qui choisit et consomme la peinture, si bien que la couleur
-				appliquée et la pile dépensée ne peuvent pas diverger. Votre inventaire n'est jamais touché.
-				'''
+			Tooltip: Ne touche jamais votre inventaire.
 		}
 
 		InventorySwap: {
 			Label: Échange d'inventaire (repli)
-			Tooltip:
-				'''
-				Échange votre pile vers la case que le jeu choisirait pendant une fraction de tick, puis la
-				remet aussitôt. À n'utiliser que si un autre mod gêne le détournement.
-				'''
+			Tooltip: Échange brièvement des piles. Seulement si un mod gêne le détournement.
 		}
 	}
 

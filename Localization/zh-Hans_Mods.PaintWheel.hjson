@@ -14,35 +14,35 @@ Keybinds: {
 
 UI: {
 	AutoPreset: 你身上的全部
-	CoatingOff: 再次点击即可取消
+	CoatingOff: 点击即可取消
 	NoPaint: 放置方块时不上漆
 	NoPaintResume: 恢复给方块上漆
 	NoPaintOn: 不上漆
 	NoPaintOff: 上漆
-	ScrollHint: 滚动滚轮或点击箭头查看更多油漆
-	PaletteHint: 点击切换调色板
-	PaletteScrollHint: 滚动滚轮或点击名称切换调色板
+	ScrollHint: 滚动查看更多油漆
+	PaletteHint: 切换调色板
+	PaletteScrollHint: 滚动切换调色板
 	Empty: 已用完
 	NoPaints: 未载入任何油漆
-	NoAutoPaint: 未开启自动上漆时，方块不会被上色
-	SlotPickPaint: 按 {0} 选择这种油漆
-	SlotPickCoating: 按 {0} 选择这种涂层
+	NoAutoPaint: 放置的方块不会上漆
+	SlotPickPaint: 按 {0} 选择
+	SlotPickCoating: 按 {0} 选择
 	Disabled: Paint Wheel 出现错误，已停止应用你选择的油漆。详情见 client.log。
 	NewPalette: 用身上的油漆新建调色板
-	DeletePalette: 删除这个调色板
-	EditHint: 点击颜色即可加入或移除。
-	AutoPaletteHint: 自动收录你身上的所有油漆。点击颜色即可加入或移除。
+	DeletePalette: 删除调色板
+	EditHint: 点击颜色即可加入或移除
+	AutoPaletteHint: 自动收录。点击即可加入或移除
 	NewPaletteName: 调色板
 	ConfirmDelete: 再次点击以删除
-	PaletteHintNew: 点击查看调色板
+	PaletteHintNew: 打开调色板
 	RanOut: "{0}已用完"
-	PaintBoth: 用任一工具给方块和墙上漆
-	PaintBothResume: 恢复为每种工具只漆一半
+	PaintBoth: 给方块和墙上漆
+	PaintBothResume: 每种工具只漆一半
 	PaintBothOn: 方块和墙
 	PaintBothOff: 每种工具一半
 	NoToolToSwap: 没有可拿的{0}
 	NewEmptyPalette: 新建空调色板
-	RenamePalette: 重命名这个调色板
+	RenamePalette: 重命名调色板
 	RenameHint: 回车保存，Esc 取消
 	NothingToShow: 没有可选的油漆
 	PaintToolNeeded: 需要手持油漆工具
@@ -73,7 +73,7 @@ Configs: {
 
 		Language: {
 			Label: 语言
-			Tooltip: 自动表示跟随游戏的语言设置。菲律宾语单独列出，因为泰拉瑞亚本身没有这个语言选项。
+			Tooltip: 自动表示跟随游戏语言。保存时应用。
 		}
 
 		Headers: {
@@ -84,55 +84,47 @@ Configs: {
 
 		OpenWithRightClick: {
 			Label: 右键打开
-			Tooltip:
-				'''
-				手持油漆工具时右键会打开轮盘，而不是使用工具。
-				如果别的模组需要右键，可以关掉这一项；快捷键仍然可用。
-				'''
+			Tooltip: 手持油漆工具时右键打开轮盘。快捷键始终可用。
 		}
 
 		OpenMode: {
 			Label: 右键行为
-			Tooltip: 是按住时才显示，还是一直留在屏幕上直到你选完。
+			Tooltip: 按住时选择，或点一下让它保持打开。
 		}
 
 		RequirePaintTool: {
 			Label: 仅在手持油漆工具时
-			Tooltip: 把轮盘和它的快捷键限制在油漆工具上（装备喷漆器时手持方块也算）。
+			Tooltip: 仅在手持油漆工具，或装备喷漆器并手持方块时打开。
 		}
 
 		PlaySounds: {
 			Label: 播放音效
-			Tooltip: 在颜色之间移动时的轻响，以及确认时的提示音。
+			Tooltip: 甩动时的轻响，以及选中时的音效。
 		}
 
 		Layout: {
 			Label: 选色界面形状
-			Tooltip: 围绕光标的一圈色块、光标旁边的一列色条，或一次显示所有色块的网格。
+			Tooltip: 一圈、一列，或显示所有颜色的网格。
 		}
 
 		Appearance: {
 			Label: 尺寸与外观
-			Tooltip: 界面有多大，以及它会画出什么。
+			Tooltip: 界面大小与外观。
 		}
 
 		Supply: {
 			Label: 存量显示
-			Tooltip: 色块如何显示这种油漆还剩多少。
+			Tooltip: 色块如何显示油漆快用完。
 		}
 
 		Advanced: {
 			Label: 高级
-			Tooltip: 上漆行为、涂层，以及模组冲突时的备用方案。
+			Tooltip: 上漆行为与模组冲突时的备用方案。
 		}
 
 		Presets: {
 			Label: 调色板
-			Tooltip:
-				'''
-				已保存的调色板。点击轮盘中心或上方的调色板名称即可打开调色板面板，在那里切换调色板并修改其中的颜色。
-				其中始终有一个会自动装入你身上携带的所有油漆。
-				'''
+			Tooltip: 已保存的调色板。也可以在轮盘中心修改。
 		}
 	}
 
@@ -147,85 +139,72 @@ Configs: {
 
 		ShowItemIcons: {
 			Label: 显示物品图标
-			Tooltip: 在颜色上叠加油漆桶的图标。默认关闭：你要挑的本来就是颜色本身。
+			Tooltip: 在每个色块上画出油漆的物品图标。
 		}
 
 		ShowBackgroundPanel: {
 			Label: 绘制背景面板
-			Tooltip: 默认关闭：色块直接叠在世界上更清楚。开启后会在它们后面加上泰拉瑞亚常见的半透明面板。
+			Tooltip: 在色块后面绘制面板。
 		}
 
 		ShowQuickKeys: {
 			Label: 在色块上显示数字键
-			Tooltip:
-				'''
-				轮盘打开时，数字键会选择前十个色块，而不是切换快捷栏。
-				这里会像快捷栏一样显示每个键对应哪一个。
-				'''
+			Tooltip: 显示每个色块对应的数字键。
 		}
 
 		ShowStackCounts: {
 			Label: 显示堆叠数量
-			Tooltip: 在色块上显示每种油漆的携带数量，位置和物品栏格子的堆叠数一样。
+			Tooltip: 显示每种油漆的携带数量。
 		}
 
 		ShowCursorReadout: {
 			Label: 在光标旁显示当前油漆
-			Tooltip:
-				'''
-				在游戏不显示信息的地方，于光标旁显示一个小标记：放置的方块会从喷漆器获得的油漆、
-				漆刷或滚刷的方块与墙开关，以及受限刮刀会刮掉什么。
-				'''
+			Tooltip: 在光标旁显示喷漆器油漆、同时漆方块与墙和刮除模式。
 		}
 
 		WheelRadius: {
 			Label: 轮盘半径
-			Tooltip: 光标到色块的距离，单位为像素。这是下限：色块排满时，轮盘会自动扩大到互不相碰为止。
+			Tooltip: 光标到色块的最小距离。色块排满时轮盘会扩大。
 		}
 
 		SwatchSize: {
 			Label: 色块大小
-			Tooltip: 每个圆形色块的直径，单位为像素。
+			Tooltip: 色块直径，单位为像素。
 		}
 
 		DeadZoneRadius: {
 			Label: 中心死区
-			Tooltip: 在这个半径内松手会取消选择，保留原来的油漆。
+			Tooltip: 在这个半径内松手会取消选择。
 		}
 
 		MaxSwatches: {
 			Label: 每圈色块数
-			Tooltip: 超过十二个就很难甩手选中，所以上限是十二。多出来的会翻到下一页，而不是被丢掉。
+			Tooltip: 最多 12 个。多出的油漆会翻到下一页。
 		}
 
 		OpenAnimationTicks: {
 			Label: 展开动画时长
-			Tooltip:
-				'''
-				轮盘弹出所需的时间，单位为帧：60 帧为一秒，0 为立即。
-				翻页或切换调色板的时长为其一倍半。
-				请保持短一些，否则会显得迟钝。
-				'''
+			Tooltip: 单位为帧：60 帧为一秒，0 为立即。
 		}
 
 		BarCellWidth: {
 			Label: 色条宽度
-			Tooltip: 色条布局中每条颜色的宽度。
+			Tooltip: 每条颜色的宽度。
 		}
 
 		BarCellHeight: {
 			Label: 色条高度
-			Tooltip: 每条颜色的高度。条越高，划过时越容易选中。
+			Tooltip: 每条颜色的高度。
 		}
 
 		BarSwatchesPerPage: {
 			Label: 每页色条数
-			Tooltip: 在需要用箭头翻页之前，一页色条能放下多少种颜色。
+			Tooltip: 需要箭头翻页前每页的颜色数。
 		}
 
 		PaletteBoardSize: {
 			Label: 面板大小
-			Tooltip: 从轮盘中心打开的调色板面板的大小，以百分比计。设为 50、100 或 150 时像素画最清晰。
+			Tooltip: 以百分比计。设为 50、100 或 150 时最清晰。
 		}
 	}
 
@@ -234,11 +213,7 @@ Configs: {
 
 		FadeStartStack: {
 			Label: 开始变淡的数量
-			Tooltip:
-				'''
-				达到这个堆叠数即视为充足。低于它，色块会变淡，外圈也会随之减少。
-				数量按所有格子合计，所以两个半堆也能正确显示。
-				'''
+			Tooltip: 堆叠数低于此值时色块变淡，按所有格子合计。
 		}
 
 		MinimumSwatchOpacity: {
@@ -248,21 +223,17 @@ Configs: {
 
 		ShowDepletionRing: {
 			Label: 存量不足指示环
-			Tooltip:
-				'''
-				色块周围的一圈小点，会随着这种油漆减少而变空。只有当堆叠数低于“开始变淡的数量”时才出现，
-				这样满堆叠的轮盘看起来才干净。把那个数值调到高于你平时的堆叠量，就能在每个色块上都看到它。
-				'''
+			Tooltip: 一圈小点，会随着油漆减少而变空。
 		}
 
 		DepletionRingSegments: {
 			Label: 指示环点数
-			Tooltip: 环上小点的数量。分立的点更贴合像素风格。
+			Tooltip: 环上小点的数量。
 		}
 
 		HideEmptySwatches: {
 			Label: 隐藏已用完的颜色
-			Tooltip: 默认关闭：用完的颜色会保留原位，这样建造途中轮盘不会在手下变动。开启则改为直接移除。
+			Tooltip: 隐藏已用完的油漆。关闭可保持布局不变。
 		}
 	}
 
@@ -271,40 +242,27 @@ Configs: {
 
 		OverrideMode: {
 			Label: 油漆选取方式
-			Tooltip:
-				'''
-				模组用什么方式让游戏的上漆代码使用你选的颜色。
-				拦截是默认方式，完全不会动你的物品栏。
-				'''
+			Tooltip: 你的选择如何应用。没有模组冲突就保持拦截。
 		}
 
 		FallBackToAnyPaintWhenEmpty: {
 			Label: 用完后改用其他油漆
-			Tooltip: 默认关闭。你选的油漆用完时会停止上漆，而不是悄悄消耗另一种颜色。
+			Tooltip: 所选油漆用完时改用其他油漆，而不是停止上漆。
 		}
 
 		ShowCoatingRow: {
 			Label: 显示涂层一行
-			Tooltip: 轮盘下方的一行，包含发光涂层、回声涂层，以及一个关闭选项。
+			Tooltip: 显示发光涂层和回声涂层按钮。
 		}
 
 		AutoPaintPlacedTiles: {
 			Label: 放置方块时自动上漆
-			Tooltip:
-				'''
-				默认关闭，因为这本来是喷漆器的作用，而那是要买的饰品。
-				开启后，你放下的每个方块和墙壁都会带上所选颜色，并照常消耗油漆；
-				建造快捷开关里的喷漆器图标可以再把它关掉。
-				'''
+			Tooltip: 放置方块时就上漆，如同喷漆器。
 		}
 
 		SmartCoating: {
 			Label: 智能涂层顺序
-			Tooltip:
-				'''
-				同时选了颜色和涂层时，优先补上目标还缺的那一样，这样按住鼠标就能两样都上。
-				关闭则始终先上涂层。
-				'''
+			Tooltip: 目标还缺油漆或涂层中的哪一样，就补上哪一样。
 		}
 	}
 
@@ -313,12 +271,12 @@ Configs: {
 
 		Name: {
 			Label: 名称
-			Tooltip: 选中这个调色板时显示在轮盘上方。
+			Tooltip: 显示在轮盘上方。
 		}
 
 		Paints: {
 			Label: 油漆
-			Tooltip: 点击颜色可以添加或移除。数字是它在轮盘中的位置。
+			Tooltip: 点击可以添加或移除。数字是它在轮盘中的位置。
 		}
 	}
 
@@ -327,17 +285,17 @@ Configs: {
 
 		Wheel: {
 			Label: 轮盘
-			Tooltip: 色块围绕光标排成一圈，朝某个方向甩动即可选中。
+			Tooltip: 围绕光标的一圈。甩动即可选中。
 		}
 
 		Bar: {
 			Label: 色条
-			Tooltip: 色块在光标旁排成一列，沿着它滑动即可选中。
+			Tooltip: 光标旁的一列。滑动即可选中。
 		}
 
 		Grid: {
 			Label: 网格
-			Tooltip: 所有颜色在光标下排成几行。没有任何东西被隐藏，因此完整的调色板不需要翻页。
+			Tooltip: 一次显示所有颜色，不需要翻页。
 		}
 	}
 
@@ -346,17 +304,12 @@ Configs: {
 
 		Hold: {
 			Label: 按住打开
-			Tooltip: 按住右键，朝某个颜色甩动，松手即选中。屏幕上不会留下任何东西，也不需要再关闭。
+			Tooltip: 按住右键，甩动，松手。
 		}
 
 		Click: {
 			Label: 点击打开
-			Tooltip:
-				'''
-				点一下右键界面就会留在屏幕上，不用一直按住。点击颜色或刮除选项会选中并关闭；
-				涂层、调色板和刮刀按钮则会保持打开，方便你一次设置多项。
-				再按一次右键或按 Esc 即可收起。
-				'''
+			Tooltip: 保持打开，直到你选中颜色或再按一次右键。
 		}
 	}
 
@@ -365,20 +318,12 @@ Configs: {
 
 		Detour: {
 			Label: 拦截（推荐）
-			Tooltip:
-				'''
-				拦截游戏中同时负责挑选和消耗油漆的那次查找，因此涂上的颜色和消耗的堆叠绝不会对不上。
-				物品栏永远不会被重新排列。
-				'''
+			Tooltip: 完全不会动你的物品栏。
 		}
 
 		InventorySwap: {
 			Label: 物品栏交换（备用）
-			Tooltip:
-				'''
-				在极短的一瞬间把你选的那堆油漆换到游戏会挑中的格子，随即换回来。
-				只有当别的模组干扰拦截时才需要使用。
-				'''
+			Tooltip: 瞬间交换堆叠。仅在别的模组干扰拦截时使用。
 		}
 	}
 

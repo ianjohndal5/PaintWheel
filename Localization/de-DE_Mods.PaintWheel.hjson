@@ -14,43 +14,43 @@ Keybinds: {
 
 UI: {
 	AutoPreset: Alles, was du dabeihast
-	CoatingOff: Erneut klicken, um sie zu entfernen
+	CoatingOff: Klicken zum Entfernen
 	NoPaint: Blöcke unbemalt setzen
 	NoPaintResume: Blöcke wieder bemalen
 	NoPaintOn: Unbemalt
 	NoPaintOff: Bemalt
-	ScrollHint: Scrolle oder klicke die Pfeile für weitere Farben
-	PaletteHint: Klicken, um die Palette zu wechseln
-	PaletteScrollHint: Scrolle oder klicke den Namen, um die Palette zu wechseln
+	ScrollHint: Scrollen für weitere Farben
+	PaletteHint: Palette wechseln
+	PaletteScrollHint: Scrollen wechselt die Palette
 	Empty: nichts übrig
 	NoPaints: Keine Farben geladen
-	NoAutoPaint: Blöcke werden nur bemalt, wenn Auto-Bemalen aktiv ist
-	SlotPickPaint: Mit {0} diese Farbe auswählen
-	SlotPickCoating: Mit {0} diese Beschichtung auswählen
+	NoAutoPaint: Gesetzte Blöcke bleiben unbemalt
+	SlotPickPaint: Mit {0} wählen
+	SlotPickCoating: Mit {0} wählen
 	Disabled: Paint Wheel hatte einen Fehler und wendet deine Farbe nicht mehr an. Details stehen in client.log.
-	NewPalette: Neue Palette aus deinem Vorrat
-	DeletePalette: Diese Palette löschen
-	EditHint: Klicke eine Farbe an, um sie hinzuzufügen oder zu entfernen.
-	AutoPaletteHint: Füllt sich mit jeder Farbe, die du dabeihast. Klicke eine Farbe an, um sie hinzuzufügen oder zu entfernen.
+	NewPalette: Neue Palette aus deinen Farben
+	DeletePalette: Palette löschen
+	EditHint: Farbe anklicken zum Hinzufügen oder Entfernen
+	AutoPaletteHint: Automatisch gefüllt. Klicken zum Hinzufügen oder Entfernen
 	NewPaletteName: Palette
 	ConfirmDelete: Zum Löschen erneut klicken
-	PaletteHintNew: Klicken für Paletten
+	PaletteHintNew: Paletten öffnen
 	RanOut: "{0} ist aufgebraucht"
-	PaintBoth: Blöcke und Wände mit jedem Werkzeug malen
-	PaintBothResume: Zurück zu einer Hälfte je Werkzeug
+	PaintBoth: Blöcke und Wände malen
+	PaintBothResume: Eine Hälfte je Werkzeug malen
 	PaintBothOn: Blöcke und Wände
 	PaintBothOff: Eine Hälfte je Werkzeug
 	NoToolToSwap: Kein {0} zum Halten
 	NewEmptyPalette: Neue leere Palette
-	RenamePalette: Diese Palette umbenennen
-	RenameHint: Enter übernimmt, Escape bricht ab
+	RenamePalette: Palette umbenennen
+	RenameHint: Enter speichert, Esc bricht ab
 	NothingToShow: Keine Farbe zur Auswahl
 	PaintToolNeeded: Malwerkzeug benötigt
 
 	Keys: {
-		MouseLeft: der linken Maustaste
-		MouseRight: der rechten Maustaste
-		MouseMiddle: der mittleren Maustaste
+		MouseLeft: Linksklick
+		MouseRight: Rechtsklick
+		MouseMiddle: Mittelklick
 		Mouse4: Maustaste 4
 		Mouse5: Maustaste 5
 	}
@@ -73,13 +73,7 @@ Configs: {
 
 		Language: {
 			Label: Sprache
-			Tooltip:
-				'''
-				Welche Sprache der Text dieser Mod nutzt. Automatisch folgt der Einstellung des Spiels; alles
-				andere lässt die Mod in dieser Sprache sprechen, egal was im Spiel eingestellt ist. Filipino
-				steht in der Liste, weil Terraria diese Sprache nicht kennt.
-				Wird beim Speichern übernommen. Diese Seite zeigt ihre neuen Beschriftungen beim nächsten Öffnen.
-				'''
+			Tooltip: Automatisch folgt der Sprache des Spiels. Wird beim Speichern übernommen.
 		}
 
 		Headers: {
@@ -90,64 +84,47 @@ Configs: {
 
 		OpenWithRightClick: {
 			Label: Mit Rechtsklick öffnen
-			Tooltip:
-				'''
-				Ein Rechtsklick mit einem Malwerkzeug öffnet das Rad, statt zuzuschlagen.
-				Ausschalten, wenn eine andere Mod den Rechtsklick braucht; die Tastenbelegung bleibt.
-				'''
+			Tooltip: Rechtsklick mit einem Malwerkzeug öffnet das Rad. Die Tastenbelegung geht immer.
 		}
 
 		OpenMode: {
 			Label: Verhalten beim Rechtsklick
-			Tooltip: Ob das Menü nur gehalten offen bleibt oder offen stehen bleibt, bis du fertig bist.
+			Tooltip: Halten zum Wählen oder einmal klicken, damit es offen bleibt.
 		}
 
 		RequirePaintTool: {
 			Label: Nur mit Malwerkzeug in der Hand
-			Tooltip:
-				'''
-				Beschränkt Rad und Tasten auf Malwerkzeuge (und auf Blöcke in der Hand, wenn der
-				Farbsprüher ausgerüstet ist).
-				'''
+			Tooltip: Nur mit Malwerkzeug in der Hand, oder mit Blöcken und Farbsprüher.
 		}
 
 		PlaySounds: {
 			Label: Töne abspielen
-			Tooltip: Ein Ticken beim Wechseln zwischen Farbfeldern und ein Ton beim Bestätigen.
+			Tooltip: Ticken beim Wechseln und ein Ton beim Auswählen.
 		}
 
 		Layout: {
 			Label: Form des Menüs
-			Tooltip:
-				'''
-				Ein Ring aus Farbfeldern um den Zeiger, eine Spalte aus Farbbändern daneben
-				oder ein Raster mit allen Farbfeldern auf einmal.
-				'''
+			Tooltip: Ein Ring, eine Spalte oder ein Raster aller Farben.
 		}
 
 		Appearance: {
 			Label: Größen und Optik
-			Tooltip: Wie groß das Menü ist und was es zeichnet.
+			Tooltip: Größe und Optik des Menüs.
 		}
 
 		Supply: {
 			Label: Vorratsanzeige
-			Tooltip: Wie ein Farbfeld zeigt, wie viel von der Farbe noch übrig ist.
+			Tooltip: Wie Farbfelder einen knappen Vorrat zeigen.
 		}
 
 		Advanced: {
 			Label: Erweitert
-			Tooltip: Malverhalten, Beschichtungen und die Notlösung für Mod-Konflikte.
+			Tooltip: Malverhalten und Mod-Kompatibilität.
 		}
 
 		Presets: {
 			Label: Paletten
-			Tooltip:
-				'''
-				Gespeicherte Paletten. Ein Klick auf die Mitte des Rades oder den Palettennamen darüber öffnet die
-				Palettentafel, auf der du sie wechselst und ihre Farben änderst.
-				Eine Palette füllt sich immer automatisch mit allem, was du dabeihast.
-				'''
+			Tooltip: Gespeicherte Paletten. Auch über die Mitte des Rades bearbeitbar.
 		}
 	}
 
@@ -162,101 +139,72 @@ Configs: {
 
 		ShowItemIcons: {
 			Label: Gegenstandsbilder zeigen
-			Tooltip:
-				'''
-				Zeichnet das Bild der Farbdose über ihre Farbe. Standardmäßig aus: die Farbe selbst ist
-				das, was du auswählst.
-				'''
+			Tooltip: Zeichnet das Bild der Farbdose auf jedes Farbfeld.
 		}
 
 		ShowBackgroundPanel: {
 			Label: Hintergrundfläche zeichnen
-			Tooltip:
-				'''
-				Standardmäßig aus: die Farbfelder lesen sich direkt über der Welt besser. Einschalten für
-				die übliche durchscheinende Terraria-Fläche dahinter.
-				'''
+			Tooltip: Zeichnet eine Fläche hinter die Farbfelder.
 		}
 
 		ShowQuickKeys: {
 			Label: Zifferntasten auf Farbfeldern zeigen
-			Tooltip:
-				'''
-				Solange das Rad offen ist, wählen die Zifferntasten die ersten zehn Farbfelder statt
-				der Schnellleiste. Das zeigt, welche Taste was wählt - so wie die Schnellleiste ihre eigenen.
-				'''
+			Tooltip: Zeigt, welche Zifferntaste welches Farbfeld wählt.
 		}
 
 		ShowStackCounts: {
 			Label: Stapelgrößen zeigen
-			Tooltip: Wie viel du von jeder Farbe dabeihast, auf ihrem Farbfeld - wo ein Inventarplatz seinen Stapel zeigt.
+			Tooltip: Zeigt, wie viel du von jeder Farbe dabeihast.
 		}
 
 		ShowCursorReadout: {
 			Label: Deine Farbe neben dem Zeiger zeigen
-			Tooltip:
-				'''
-				Eine kleine Markierung am Zeiger, wo das Spiel nichts anzeigt: die Farbe, die ein gesetzter Block
-				vom Farbsprüher bekommt, der Schalter für Blöcke und Wände an Pinsel oder Roller, und was der Schaber nimmt.
-				'''
+			Tooltip: Zeigt Sprüherfarbe, Blöcke-und-Wände-Modus und Schabmodus am Zeiger.
 		}
 
 		WheelRadius: {
 			Label: Radius des Rades
-			Tooltip:
-				'''
-				Abstand vom Zeiger zu den Farbfeldern in Pixeln. Gilt als Mindestwert: ein voller Ring
-				wird so weit größer, wie es nötig ist, damit sich die Felder nicht berühren.
-				'''
+			Tooltip: Mindestabstand vom Zeiger zu den Farbfeldern. Volle Ringe werden größer.
 		}
 
 		SwatchSize: {
 			Label: Größe der Farbfelder
-			Tooltip: Durchmesser jedes Farbfelds in Pixeln.
+			Tooltip: Durchmesser der Farbfelder in Pixeln.
 		}
 
 		DeadZoneRadius: {
 			Label: Tote Zone in der Mitte
-			Tooltip: Loslassen innerhalb dieses Radius bricht ab und behält die bisherige Farbe.
+			Tooltip: Loslassen innerhalb dieses Radius bricht ab.
 		}
 
 		MaxSwatches: {
 			Label: Farbfelder pro Ring
-			Tooltip:
-				'''
-				Über zwölf lässt sich nicht mehr zielsicher auswählen, darum ist zwölf die Grenze. Alles
-				darüber wandert auf die nächste Seite, statt wegzufallen.
-				'''
+			Tooltip: Höchstens 12. Weitere Farben kommen auf die nächste Seite.
 		}
 
 		OpenAnimationTicks: {
 			Label: Dauer der Öffnungsanimation
-			Tooltip:
-				'''
-				Wie lange das Rad zum Aufklappen braucht, in Ticks: 60 sind eine Sekunde, 0 ist sofort.
-				Ein Seiten- oder Palettenwechsel dauert anderthalbmal so lang.
-				Kurz halten, sonst wirkt es träge.
-				'''
+			Tooltip: In Ticks: 60 sind eine Sekunde, 0 ist sofort.
 		}
 
 		BarCellWidth: {
 			Label: Breite der Bänder
-			Tooltip: Breite jedes Farbbands in der Leistenansicht.
+			Tooltip: Breite jedes Farbbands.
 		}
 
 		BarCellHeight: {
 			Label: Höhe der Bänder
-			Tooltip: Höhe jedes Farbbands. Höhere Bänder trifft man beim Ziehen leichter.
+			Tooltip: Höhe jedes Farbbands.
 		}
 
 		BarSwatchesPerPage: {
 			Label: Bänder pro Seite
-			Tooltip: Wie viele Farben auf eine Seite der Leiste passen, bevor die Pfeile übernehmen.
+			Tooltip: Farben pro Seite, bevor die Pfeile kommen.
 		}
 
 		PaletteBoardSize: {
 			Label: Tafelgröße
-			Tooltip: Größe der Palettentafel, die sich aus der Mitte des Rades öffnet, in Prozent. Bei 50, 100 und 150 bleibt ihre Pixelgrafik scharf.
+			Tooltip: In Prozent. Bei 50, 100 und 150 bleibt sie scharf.
 		}
 	}
 
@@ -265,41 +213,27 @@ Configs: {
 
 		FadeStartStack: {
 			Label: Verblassen ab
-			Tooltip:
-				'''
-				Stapelgröße, ab der ein Farbfeld als voll gilt. Darunter verblasst es und sein Ring leert
-				sich. Über alle Plätze zusammengezählt, damit zwei halbe Stapel stimmen.
-				'''
+			Tooltip: Unter dieser Stapelgröße verblassen Farbfelder, über alle Plätze gezählt.
 		}
 
 		MinimumSwatchOpacity: {
 			Label: Geringste Deckkraft
-			Tooltip: Wie blass ein fast leeres Farbfeld höchstens werden darf.
+			Tooltip: Wie blass ein fast leeres Farbfeld werden kann.
 		}
 
 		ShowDepletionRing: {
 			Label: Ring bei knappem Vorrat
-			Tooltip:
-				'''
-				Ein Ring aus Punkten um ein Farbfeld, der sich leert, während die Farbe zur Neige geht.
-				Er erscheint erst, wenn der Stapel unter Verblassen ab fällt, damit volle Stapel das Rad
-				nicht überladen. Setze Verblassen ab höher als deine übliche Stapelgröße, um ihn überall
-				zu sehen.
-				'''
+			Tooltip: Ein Ring aus Punkten, der sich leert, wenn eine Farbe knapp wird.
 		}
 
 		DepletionRingSegments: {
 			Label: Punkte im Vorratsring
-			Tooltip: Anzahl der Punkte im Ring. Einzelne Punkte passen besser zur Pixeloptik.
+			Tooltip: Anzahl der Punkte im Ring.
 		}
 
 		HideEmptySwatches: {
 			Label: Leere Farbfelder ausblenden
-			Tooltip:
-				'''
-				Standardmäßig aus: ein leeres Feld behält seinen Platz, damit sich das Rad beim Bauen
-				nicht unter der Hand verschiebt. Einschalten, um sie stattdessen zu entfernen.
-				'''
+			Tooltip: Blendet aufgebrauchte Farben aus. Aus hält die Anordnung stabil.
 		}
 	}
 
@@ -308,44 +242,27 @@ Configs: {
 
 		OverrideMode: {
 			Label: Methode der Farbwahl
-			Tooltip:
-				'''
-				Wie die Mod deine Farbe der Malroutine des Spiels aufzwingt.
-				Umleitung ist der Standard und fasst dein Inventar nie an.
-				'''
+			Tooltip: Wie deine Wahl angewendet wird. Behalte Umleitung, außer bei Mod-Konflikten.
 		}
 
 		FallBackToAnyPaintWhenEmpty: {
 			Label: Andere Farbe nehmen, wenn leer
-			Tooltip:
-				'''
-				Standardmäßig aus. Geht die gewählte Farbe aus, hört das Malen auf, statt still eine
-				andere Farbe zu verbrauchen.
-				'''
+			Tooltip: Geht deine Farbe aus, wird eine andere genommen, statt aufzuhören.
 		}
 
 		ShowCoatingRow: {
 			Label: Beschichtungsreihe zeigen
-			Tooltip: Eine Reihe unter dem Rad für Leucht- und Echo-Beschichtung samt Ausschalter.
+			Tooltip: Zeigt die Knöpfe für Leucht- und Echo-Beschichtung.
 		}
 
 		AutoPaintPlacedTiles: {
 			Label: Blöcke beim Setzen bemalen
-			Tooltip:
-				'''
-				Standardmäßig aus, denn das ist die Aufgabe des Farbsprühers, und den kauft man sich.
-				An bedeutet: jeder gesetzte Block und jede Wand bekommt deine Farbe und verbraucht sie
-				wie sonst auch; das Farbsprüher-Symbol bei den Bauhilfen schaltet es wieder aus.
-				'''
+			Tooltip: Bemalt Blöcke beim Setzen, wie der Farbsprüher.
 		}
 
 		SmartCoating: {
 			Label: Kluge Reihenfolge der Beschichtung
-			Tooltip:
-				'''
-				Sind Farbe und Beschichtung gewählt, wird immer das aufgetragen, was dem Ziel noch fehlt,
-				sodass Draufhalten beides erledigt. Aus heißt: die Beschichtung hat immer Vorrang.
-				'''
+			Tooltip: Trägt auf, was dem Ziel noch fehlt: Farbe oder Beschichtung.
 		}
 	}
 
@@ -354,12 +271,12 @@ Configs: {
 
 		Name: {
 			Label: Name
-			Tooltip: Wird über dem Rad angezeigt, solange diese Palette gewählt ist.
+			Tooltip: Wird über dem Rad angezeigt.
 		}
 
 		Paints: {
 			Label: Farben
-			Tooltip: Klicke eine Farbe an, um sie hinzuzufügen oder zu entfernen. Die Zahl ist ihr Platz im Ring.
+			Tooltip: Klicken zum Hinzufügen oder Entfernen. Die Zahl ist ihr Platz im Ring.
 		}
 	}
 
@@ -368,17 +285,17 @@ Configs: {
 
 		Wheel: {
 			Label: Rad
-			Tooltip: Farbfelder im Ring um den Zeiger, gewählt durch eine Bewegung in ihre Richtung.
+			Tooltip: Ein Ring um den Zeiger. Zum Wählen in eine Richtung ziehen.
 		}
 
 		Bar: {
 			Label: Leiste
-			Tooltip: Farbfelder in einer Spalte neben dem Zeiger, gewählt durch Ziehen nach unten.
+			Tooltip: Eine Spalte neben dem Zeiger. Zum Wählen darüberziehen.
 		}
 
 		Grid: {
 			Label: Raster
-			Tooltip: Alle Farbfelder in Reihen unter dem Zeiger. Nichts ist verdeckt, eine volle Palette braucht also keine Seiten.
+			Tooltip: Alle Farben auf einmal, ohne Seiten.
 		}
 	}
 
@@ -387,21 +304,12 @@ Configs: {
 
 		Hold: {
 			Label: Gedrückt halten
-			Tooltip:
-				'''
-				Rechte Maustaste halten, zur Farbe ziehen, loslassen. Es bleibt nichts auf dem Bildschirm
-				stehen, das man wegklicken müsste.
-				'''
+			Tooltip: Rechte Maustaste halten, ziehen, loslassen.
 		}
 
 		Click: {
 			Label: Mit einem Klick öffnen
-			Tooltip:
-				'''
-				Ein Rechtsklick lässt das Menü stehen, ohne Halten. Ein Klick auf eine Farbe oder eine Schaboption
-				wählt sie und schließt; Beschichtungen, Paletten und der Schaber-Knopf lassen es offen, damit du
-				mehreres einstellen kannst. Erneut rechtsklicken oder Esc drücken schließt es.
-				'''
+			Tooltip: Bleibt offen, bis du eine Farbe wählst oder erneut rechtsklickst.
 		}
 	}
 
@@ -410,20 +318,12 @@ Configs: {
 
 		Detour: {
 			Label: Umleitung (empfohlen)
-			Tooltip:
-				'''
-				Fängt die Abfrage ab, die im Spiel Farbe auswählt und verbraucht, sodass aufgetragene
-				Farbe und verbrauchter Stapel nie auseinandergehen. Dein Inventar bleibt unberührt.
-				'''
+			Tooltip: Fasst dein Inventar nie an.
 		}
 
 		InventorySwap: {
 			Label: Inventartausch (Notlösung)
-			Tooltip:
-				'''
-				Tauscht deinen Stapel für den Bruchteil eines Ticks auf den Platz, den das Spiel wählen
-				würde, und sofort wieder zurück. Nur nötig, wenn eine Mod die Umleitung stört.
-				'''
+			Tooltip: Tauscht kurz Stapel. Nur nutzen, wenn eine Mod die Umleitung stört.
 		}
 	}
 

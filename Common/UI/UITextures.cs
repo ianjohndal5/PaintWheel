@@ -10,8 +10,8 @@ namespace PaintWheel.Common.UI;
 
 /// <summary>
 /// The mod's own art, from Assets/Textures: the paint-both icon, the wood block and wall the scrape
-/// wheel shows, the palette board's pieces and the picker's. Loaded on first use; null until loaded, so
-/// every caller keeps a fallback.
+/// wheel shows, the palette board's pieces and the picker's. Loaded on first use. A file that is missing
+/// comes back null rather than throwing, which is what every caller's drawn fallback is for.
 /// </summary>
 public static class UITextures
 {
@@ -66,12 +66,11 @@ public static class UITextures
 	public static Texture2D PickerCenterHovered => Get("Picker/Wheel/hoveredcenterbutton");
 
 	/// <summary>A bottom-row button that is on - the coating in use, a switch that is set.</summary>
-	public static Texture2D PickerRowActive => Get("Picker/acriverowbutton");
+	public static Texture2D PickerRowActive => Get("Picker/activerowbutton");
 
 	public static Texture2D PickerRowInactive => Get("Picker/inactiverowbutton");
 
-
-	public static Texture2D PickerIlluminant => Get("Picker/illumunantcoatingicon");
+	public static Texture2D PickerIlluminant => Get("Picker/illuminantcoatingicon");
 
 	public static Texture2D PickerEcho => Get("Picker/echocoatingicon");
 
@@ -83,7 +82,7 @@ public static class UITextures
 	public static Texture2D PickerScrape => Get("Picker/scrapemodeicon");
 
 	/// <summary>The rack the palette's name sits on above the picker.</summary>
-	public static Texture2D PickerNameRack => Get("Picker/palletenamerack");
+	public static Texture2D PickerNameRack => Get("Picker/palettenamerack");
 
 	/// <summary>The page arrows either side of the picker.</summary>
 	public static Texture2D PickerArrowLeft => Get("Picker/arrowleft");
@@ -92,8 +91,12 @@ public static class UITextures
 
 	private static Texture2D Get(string name)
 	{
-		if (!assets.TryGetValue(name, out Asset<Texture2D> asset))
-			assets[name] = asset = ModContent.Request<Texture2D>("PaintWheel/Assets/Textures/" + name, AssetRequestMode.ImmediateLoad);
+		// RequestIfExists, so a renamed or missing file draws the fallback instead of throwing from the
+		// middle of the draw. A miss is cached as null too, so it is not looked up again every frame.
+		if (!assets.TryGetValue(name, out Asset<Texture2D> asset)) {
+			ModContent.RequestIfExists("PaintWheel/Assets/Textures/" + name, out asset, AssetRequestMode.ImmediateLoad);
+			assets[name] = asset;
+		}
 
 		return asset is { IsLoaded: true } ? asset.Value : null;
 	}
