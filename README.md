@@ -5,7 +5,7 @@ your paint tools. Hold a Paintbrush, Paint Roller or Paint Scraper, right click,
 colour and let go. Every stroke after that uses that paint, with no inventory shuffling.
 
 - **Author:** SugarDark
-- **Version:** 1.2.3
+- **Version:** 1.2.4
 - **Side:** Client
 
 ## Installing
@@ -119,7 +119,7 @@ Clone into exactly `ModSources/PaintWheel`, because the project imports `../tMod
 ```
 displayName = Paint Wheel
 author = SugarDark
-version = 1.2.3
+version = 1.2.4
 side = Client
 
 buildIgnore = README.md, tools/*, Properties/*
