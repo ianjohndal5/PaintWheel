@@ -14,45 +14,45 @@ Keybinds: {
 
 UI: {
 	AutoPreset: Tutto quello che hai
-	CoatingOff: Clicca di nuovo per toglierlo
+	CoatingOff: Clicca per toglierlo
 	NoPaint: Posiziona i blocchi senza vernice
 	NoPaintResume: Torna a verniciare i blocchi
 	NoPaintOn: Non verniciato
 	NoPaintOff: Verniciato
-	ScrollHint: Scorri o usa le frecce per altre vernici
-	PaletteHint: Clicca per cambiare tavolozza
-	PaletteScrollHint: Scorri o clicca sul nome per cambiare tavolozza
+	ScrollHint: Scorri per altre vernici
+	PaletteHint: Cambia tavolozza
+	PaletteScrollHint: Scorri per cambiare tavolozza
 	Empty: esaurita
 	NoPaints: Nessuna vernice caricata
-	NoAutoPaint: I blocchi non vengono verniciati senza la verniciatura automatica
-	SlotPickPaint: Premi {0} per scegliere questa vernice
-	SlotPickCoating: Premi {0} per scegliere questo rivestimento
+	NoAutoPaint: I blocchi posati restano senza vernice
+	SlotPickPaint: Premi {0} per scegliere
+	SlotPickCoating: Premi {0} per scegliere
 	Disabled: Paint Wheel ha avuto un errore e non applica più la tua vernice. I dettagli sono in client.log.
 	NewPalette: Nuova tavolozza da ciò che hai
-	DeletePalette: Elimina questa tavolozza
-	EditHint: Clicca un colore per aggiungerlo o toglierlo.
-	AutoPaletteHint: Si riempie con ogni vernice che hai. Clicca un colore per aggiungerlo o toglierlo.
+	DeletePalette: Elimina la tavolozza
+	EditHint: Clicca un colore per aggiungerlo o toglierlo
+	AutoPaletteHint: Riempita in automatico. Clicca per aggiungere o togliere
 	NewPaletteName: Tavolozza
 	ConfirmDelete: Clicca di nuovo per eliminare
-	PaletteHintNew: Clicca per vedere le tavolozze
+	PaletteHintNew: Apri le tavolozze
 	RanOut: Non hai più {0}
-	PaintBoth: Vernicia blocchi e muri con qualsiasi attrezzo
-	PaintBothResume: Torna a una metà per attrezzo
+	PaintBoth: Vernicia blocchi e muri
+	PaintBothResume: Una metà per attrezzo
 	PaintBothOn: Blocchi e muri
 	PaintBothOff: Una metà per attrezzo
 	NoToolToSwap: Nessun {0} da impugnare
 	NewEmptyPalette: Nuova tavolozza vuota
-	RenamePalette: Rinomina questa tavolozza
-	RenameHint: Invio per tenere, Esc per annullare
+	RenamePalette: Rinomina la tavolozza
+	RenameHint: Invio salva, Esc annulla
 	NothingToShow: Nessuna vernice da scegliere
 	PaintToolNeeded: Serve un attrezzo per verniciare
 
 	Keys: {
-		MouseLeft: il tasto sinistro del mouse
-		MouseRight: il tasto destro del mouse
-		MouseMiddle: il tasto centrale del mouse
-		Mouse4: il tasto 4 del mouse
-		Mouse5: il tasto 5 del mouse
+		MouseLeft: Tasto sinistro
+		MouseRight: Tasto destro
+		MouseMiddle: Tasto centrale
+		Mouse4: Mouse 4
+		Mouse5: Mouse 5
 	}
 
 	Scrape: {
@@ -73,13 +73,7 @@ Configs: {
 
 		Language: {
 			Label: Lingua
-			Tooltip:
-				'''
-				La lingua del testo di questa mod. Automatico segue l'impostazione del gioco; le altre fanno
-				parlare la mod in quella lingua qualunque sia quella del gioco. Il filippino è in elenco perché
-				Terraria non ha quella lingua da seguire.
-				Ha effetto al salvataggio. Questa pagina ridisegna le sue voci alla prossima apertura.
-				'''
+			Tooltip: Automatico segue la lingua del gioco. Ha effetto al salvataggio.
 		}
 
 		Headers: {
@@ -90,64 +84,47 @@ Configs: {
 
 		OpenWithRightClick: {
 			Label: Apri con il tasto destro
-			Tooltip:
-				'''
-				Il tasto destro con uno strumento da verniciatura apre la ruota invece di usarlo.
-				Disattivalo se un'altra mod ha bisogno del tasto destro; la scorciatoia resta.
-				'''
+			Tooltip: Il tasto destro con uno strumento da verniciatura apre la ruota. La scorciatoia funziona sempre.
 		}
 
 		OpenMode: {
 			Label: Comportamento del tasto destro
-			Tooltip: Se il selettore resta aperto solo mentre tieni premuto, o rimane finché non hai finito.
+			Tooltip: Tieni premuto per scegliere, o clicca una volta per lasciarlo aperto.
 		}
 
 		RequirePaintTool: {
 			Label: Solo con uno strumento da verniciatura
-			Tooltip:
-				'''
-				Limita la ruota e le sue scorciatoie agli strumenti da verniciatura (e ai blocchi in mano
-				con lo spruzzatore equipaggiato).
-				'''
+			Tooltip: Si apre solo con uno strumento da verniciatura in mano, o con blocchi e spruzzatore.
 		}
 
 		PlaySounds: {
 			Label: Riproduci i suoni
-			Tooltip: Un ticchettio passando tra i colori e un suono alla conferma.
+			Tooltip: Ticchettii passando tra i colori e un suono alla scelta.
 		}
 
 		Layout: {
 			Label: Forma del selettore
-			Tooltip:
-				'''
-				Un anello di colori attorno al cursore, una colonna di fasce accanto,
-				o una griglia con tutti i colori insieme.
-				'''
+			Tooltip: Un anello, una colonna o una griglia con tutti i colori.
 		}
 
 		Appearance: {
 			Label: Dimensioni e aspetto
-			Tooltip: Quanto è grande il selettore e cosa disegna.
+			Tooltip: Dimensioni e aspetto del selettore.
 		}
 
 		Supply: {
 			Label: Indicatore di scorte
-			Tooltip: Come ogni colore mostra quanta vernice ti resta.
+			Tooltip: Come i colori mostrano la vernice che finisce.
 		}
 
 		Advanced: {
 			Label: Avanzate
-			Tooltip: Comportamento della verniciatura, rivestimenti e la via d'uscita per i conflitti tra mod.
+			Tooltip: Comportamento della verniciatura e compatibilità con le mod.
 		}
 
 		Presets: {
 			Label: Tavolozze
-			Tooltip:
-				'''
-				Tavolozze salvate. Clicca al centro della ruota o sul nome della tavolozza sopra per aprire il pannello
-				delle tavolozze, dove passi dall'una all'altra e ne cambi i colori. C'è sempre una tavolozza che si
-				riempie da sola con tutto quello che hai addosso.
-				'''
+			Tooltip: Tavolozze salvate. Modificabili anche dal centro della ruota.
 		}
 	}
 
@@ -162,101 +139,72 @@ Configs: {
 
 		ShowItemIcons: {
 			Label: Mostra le icone degli oggetti
-			Tooltip:
-				'''
-				Disegna il barattolo sopra il suo colore. Disattivato di base: quello che scegli è il
-				colore stesso.
-				'''
+			Tooltip: Disegna il barattolo della vernice su ogni colore.
 		}
 
 		ShowBackgroundPanel: {
 			Label: Disegna il pannello di sfondo
-			Tooltip:
-				'''
-				Disattivato di base: i colori si leggono meglio direttamente sul mondo. Attivalo per il
-				solito pannello traslucido di Terraria dietro di essi.
-				'''
+			Tooltip: Disegna un pannello dietro i colori.
 		}
 
 		ShowQuickKeys: {
 			Label: Mostra i tasti numerici sui colori
-			Tooltip:
-				'''
-				Con la ruota aperta, i tasti numerici scelgono i primi dieci colori invece della barra
-				rapida. Questo mostra quale tasto sceglie cosa, come la barra rapida mostra i suoi.
-				'''
+			Tooltip: Mostra quale tasto numerico sceglie ogni colore.
 		}
 
 		ShowStackCounts: {
 			Label: Mostra le quantità
-			Tooltip: Quanta vernice di ogni tipo hai, sul suo colore, dove uno slot dell'inventario mostra la sua pila.
+			Tooltip: Mostra quanta vernice di ogni tipo hai.
 		}
 
 		ShowCursorReadout: {
 			Label: Mostra la tua vernice accanto al cursore
-			Tooltip:
-				'''
-				Un piccolo segno accanto al cursore dove il gioco non mostra nulla: la vernice che un blocco riceve
-				dallo spruzzatore, l'interruttore blocchi e muri su pennello o rullo, e cosa toglie il raschietto.
-				'''
+			Tooltip: Mostra accanto al cursore: vernice dello spruzzatore, blocchi e muri, modalità raschietto.
 		}
 
 		WheelRadius: {
 			Label: Raggio della ruota
-			Tooltip:
-				'''
-				Distanza dal cursore ai colori, in pixel. Vale come minimo: un anello pieno si allarga
-				quanto serve perché i colori non si tocchino.
-				'''
+			Tooltip: Distanza minima dal cursore ai colori. Gli anelli pieni si allargano.
 		}
 
 		SwatchSize: {
 			Label: Dimensione dei colori
-			Tooltip: Diametro di ogni cerchio di colore, in pixel.
+			Tooltip: Diametro dei cerchi di colore, in pixel.
 		}
 
 		DeadZoneRadius: {
 			Label: Zona morta centrale
-			Tooltip: Rilasciare entro questo raggio annulla e tiene la vernice che avevi già.
+			Tooltip: Rilasciare entro questo raggio annulla.
 		}
 
 		MaxSwatches: {
 			Label: Colori per anello
-			Tooltip:
-				'''
-				Oltre dodici il gesto non è più preciso, quindi dodici è il limite. Il resto passa alla
-				pagina successiva invece di sparire.
-				'''
+			Tooltip: Massimo 12. Le vernici in più vanno alla pagina successiva.
 		}
 
 		OpenAnimationTicks: {
 			Label: Durata dell'animazione
-			Tooltip:
-				'''
-				Quanto ci mette la ruota ad aprirsi, in tick: 60 sono un secondo, 0 è istantaneo.
-				Cambiare pagina o tavolozza richiede la metà del tempo in più.
-				Tienila breve o sembrerà lenta.
-				'''
+			Tooltip: In tick: 60 sono un secondo, 0 è istantaneo.
 		}
 
 		BarCellWidth: {
 			Label: Larghezza delle fasce
-			Tooltip: Larghezza di ogni fascia di colore nella barra.
+			Tooltip: Larghezza di ogni fascia di colore.
 		}
 
 		BarCellHeight: {
 			Label: Altezza delle fasce
-			Tooltip: Altezza di ogni fascia. Le fasce alte si colpiscono più facilmente.
+			Tooltip: Altezza di ogni fascia di colore.
 		}
 
 		BarSwatchesPerPage: {
 			Label: Fasce per pagina
-			Tooltip: Quanti colori stanno in una pagina della barra prima delle frecce.
+			Tooltip: Colori per pagina prima delle frecce.
 		}
 
 		PaletteBoardSize: {
 			Label: Dimensione del pannello
-			Tooltip: Dimensione del pannello delle tavolozze che si apre dal centro della ruota, in percentuale. A 50, 100 e 150 la sua pixel art resta nitida.
+			Tooltip: In percentuale. A 50, 100 e 150 resta nitido.
 		}
 	}
 
@@ -265,40 +213,27 @@ Configs: {
 
 		FadeStartStack: {
 			Label: Inizia a sbiadire a
-			Tooltip:
-				'''
-				Dimensione della pila oltre la quale un colore è considerato pieno. Sotto sbiadisce e il
-				suo anello si svuota. Contata su tutte le caselle, così due mezze pile tornano.
-				'''
+			Tooltip: I colori sbiadiscono sotto questa pila, contando tutte le caselle.
 		}
 
 		MinimumSwatchOpacity: {
 			Label: Opacità minima
-			Tooltip: Quanto può diventare pallido un colore quasi esaurito.
+			Tooltip: Quanto può sbiadire un colore quasi esaurito.
 		}
 
 		ShowDepletionRing: {
 			Label: Anello di scorta bassa
-			Tooltip:
-				'''
-				Un anello di puntini attorno a un colore, che si svuota mentre la vernice finisce. Appare
-				solo quando la pila scende sotto Inizia a sbiadire a, così una ruota di pile piene resta
-				pulita. Alza quel valore sopra le tue pile abituali per vederlo su tutti.
-				'''
+			Tooltip: Un anello di puntini che si svuota quando una vernice sta finendo.
 		}
 
 		DepletionRingSegments: {
 			Label: Puntini dell'anello
-			Tooltip: Numero di puntini nell'anello. I puntini separati si sposano con lo stile pixel art.
+			Tooltip: Numero di puntini nell'anello.
 		}
 
 		HideEmptySwatches: {
 			Label: Nascondi i colori esauriti
-			Tooltip:
-				'''
-				Disattivato di base: un colore esaurito tiene il suo posto, così la ruota non si sposta
-				sotto la mano mentre costruisci. Attivalo per toglierli.
-				'''
+			Tooltip: Nasconde le vernici esaurite. Disattivato, la disposizione resta ferma.
 		}
 	}
 
@@ -307,44 +242,27 @@ Configs: {
 
 		OverrideMode: {
 			Label: Metodo di scelta della vernice
-			Tooltip:
-				'''
-				Come la mod impone il colore scelto al codice di verniciatura del gioco.
-				La deviazione è l'impostazione di base e non tocca mai l'inventario.
-				'''
+			Tooltip: Come viene applicata la tua scelta. Tieni Deviazione salvo conflitti tra mod.
 		}
 
 		FallBackToAnyPaintWhenEmpty: {
 			Label: Usa un'altra vernice quando finisce
-			Tooltip:
-				'''
-				Disattivato di base. Quando il colore scelto finisce, la verniciatura si ferma invece di
-				consumare di nascosto un altro colore.
-				'''
+			Tooltip: Quando la vernice finisce, usane un'altra invece di fermarti.
 		}
 
 		ShowCoatingRow: {
 			Label: Mostra la fila dei rivestimenti
-			Tooltip: Una fila sotto la ruota per i rivestimenti Illuminante ed Eco, più un interruttore.
+			Tooltip: Mostra i pulsanti Illuminante ed Eco.
 		}
 
 		AutoPaintPlacedTiles: {
 			Label: Vernicia i blocchi mentre li posi
-			Tooltip:
-				'''
-				Disattivato di base, perché è il compito dello spruzzatore, che è un accessorio da
-				comprare. Attivo, ogni blocco e muro che posi prende il tuo colore e consuma vernice come
-				sempre; l'icona dello spruzzatore tra le opzioni di costruzione lo rispegne.
-				'''
+			Tooltip: Vernicia i blocchi mentre li posi, come lo spruzzatore.
 		}
 
 		SmartCoating: {
 			Label: Ordine intelligente del rivestimento
-			Tooltip:
-				'''
-				Con un colore e un rivestimento scelti, applica quello che manca al bersaglio, così
-				tenendo premuto arrivano entrambi. Disattivo, il rivestimento ha sempre la precedenza.
-				'''
+			Tooltip: Applica la vernice o il rivestimento che manca ancora al bersaglio.
 		}
 	}
 
@@ -353,12 +271,12 @@ Configs: {
 
 		Name: {
 			Label: Nome
-			Tooltip: Mostrato sopra la ruota finché questa tavolozza è scelta.
+			Tooltip: Mostrato sopra la ruota.
 		}
 
 		Paints: {
 			Label: Vernici
-			Tooltip: Clicca un colore per aggiungerlo o toglierlo. Il numero è il suo posto nell'anello.
+			Tooltip: Clicca per aggiungere o togliere. Il numero è il suo posto nell'anello.
 		}
 	}
 
@@ -367,17 +285,17 @@ Configs: {
 
 		Wheel: {
 			Label: Ruota
-			Tooltip: Colori in anello attorno al cursore, scelti con un movimento nella loro direzione.
+			Tooltip: Un anello attorno al cursore. Scegli con un gesto.
 		}
 
 		Bar: {
 			Label: Barra
-			Tooltip: Colori impilati in una colonna accanto al cursore, scelti percorrendola.
+			Tooltip: Una colonna accanto al cursore. Scegli percorrendola.
 		}
 
 		Grid: {
 			Label: Griglia
-			Tooltip: Tutti i colori in righe sotto il cursore. Niente è nascosto, quindi una tavolozza piena non ha pagine.
+			Tooltip: Tutti i colori insieme, senza pagine.
 		}
 	}
 
@@ -386,21 +304,12 @@ Configs: {
 
 		Hold: {
 			Label: Tieni premuto per aprire
-			Tooltip:
-				'''
-				Tieni premuto il tasto destro, muoviti verso un colore, rilascia per sceglierlo. Non resta
-				niente sullo schermo e non c'è niente da chiudere.
-				'''
+			Tooltip: Tieni premuto il tasto destro, muovi, rilascia.
 		}
 
 		Click: {
 			Label: Clicca per aprire
-			Tooltip:
-				'''
-				Un clic destro lascia il selettore aperto, senza tenere premuto. Cliccare un colore o un'opzione di
-				raschiatura la sceglie e chiude; rivestimenti, tavolozze e il pulsante del raschietto lo lasciano
-				aperto per impostare più cose. Clic destro di nuovo o Esc lo chiudono.
-				'''
+			Tooltip: Resta aperto finché non scegli un colore o rifai clic destro.
 		}
 	}
 
@@ -409,20 +318,12 @@ Configs: {
 
 		Detour: {
 			Label: Deviazione (consigliata)
-			Tooltip:
-				'''
-				Intercetta la ricerca del gioco che sceglie e consuma la vernice, così il colore applicato
-				e la pila spesa non possono divergere. L'inventario non viene mai riordinato.
-				'''
+			Tooltip: Non tocca mai l'inventario.
 		}
 
 		InventorySwap: {
 			Label: Scambio nell'inventario (ripiego)
-			Tooltip:
-				'''
-				Sposta la tua pila nella casella che il gioco sceglierebbe per una frazione di tick e la
-				rimette subito a posto. Usalo solo se un'altra mod ostacola la deviazione.
-				'''
+			Tooltip: Scambia brevemente le pile. Usalo solo se una mod ostacola la deviazione.
 		}
 	}
 

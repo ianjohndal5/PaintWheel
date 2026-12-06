@@ -15,7 +15,7 @@ namespace PaintWheel.Common.Systems;
 /// (the ItemCheck swap and the Paint Sprayer grant) this is everything a port to a new Terraria version
 /// has to check; PaintInventory and PaintToolSet mirror vanilla's scan order and tool ids.
 /// <para/>
-/// Verified against Terraria.Player in TML_2026_07: <c>Player.TryPainting</c> calls the public
+/// Verified against Terraria.Player in TML_2026_08: <c>Player.TryPainting</c> calls the public
 /// <c>FindPaintOrCoating()</c> once and hands that same <c>Item</c> to <c>ApplyPaint</c>, which
 /// decrements it. Selection and consumption share one reference and cannot disagree, so returning the
 /// item we want from a detour is enough - and it never touches the inventory. The inventory swap in

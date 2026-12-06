@@ -19,13 +19,27 @@ public static class PaintHover
 {
 	// Hovering is recorded while the inventory draws, which is after triggers are read, so the record
 	// is always a frame behind by the time it is used.
-	private const uint Grace = 2;
+	private const double Grace = 2;
 
 	private static int type;
-	private static uint seen;
+	private static double seen;
 
-	/// <summary>The paint or coating under the cursor, or 0 when there is none.</summary>
-	public static int Type => type > 0 && Main.GameUpdateCount - seen <= Grace ? type : 0;
+	/// <summary>
+	/// The paint or coating under the cursor, or 0 when there is none.
+	/// <para/>
+	/// Aged by <c>Main.timeForVisualEffects</c>, not <c>GameUpdateCount</c>: with auto-pause on, opening
+	/// the inventory in single player stops the world update that counts the latter, while the inventory
+	/// still draws - so a slot left behind would keep its dot beside the cursor until the game resumed.
+	/// The visual clock still ticks while paused. It wraps back to 0 once an hour, so a record from
+	/// before the wrap counts as stale rather than as hovered for the hour after it.
+	/// </summary>
+	public static int Type
+	{
+		get {
+			double age = Main.timeForVisualEffects - seen;
+			return type > 0 && age >= 0 && age <= Grace ? type : 0;
+		}
+	}
 
 	public static void Record(Item item)
 	{
@@ -33,7 +47,7 @@ public static class PaintHover
 			return;
 
 		type = item.type;
-		seen = Main.GameUpdateCount;
+		seen = Main.timeForVisualEffects;
 	}
 
 	public static void Reset()

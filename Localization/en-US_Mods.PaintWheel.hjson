@@ -14,45 +14,45 @@ Keybinds: {
 
 UI: {
 	AutoPreset: Everything you own
-	CoatingOff: Click again to take it off
+	CoatingOff: Click to remove
 	NoPaint: Place blocks unpainted
 	NoPaintResume: Paint blocks again
 	NoPaintOn: Unpainted
 	NoPaintOff: Painted
-	ScrollHint: Scroll or click the arrows for more paints
-	PaletteHint: Click to switch palette
-	PaletteScrollHint: Scroll or click the name to switch palette
+	ScrollHint: Scroll for more paints
+	PaletteHint: Switch palette
+	PaletteScrollHint: Scroll to switch palette
 	Empty: none left
 	NoPaints: No paints loaded
-	NoAutoPaint: Blocks are not painted unless auto-paint is on
-	SlotPickPaint: Press {0} to select this paint
-	SlotPickCoating: Press {0} to select this coating
+	NoAutoPaint: Placed blocks stay unpainted
+	SlotPickPaint: Press {0} to pick
+	SlotPickCoating: Press {0} to pick
 	Disabled: Paint Wheel hit an error and has stopped applying your paint. Details are in client.log.
-	NewPalette: New palette from what you carry
-	DeletePalette: Delete this palette
-	EditHint: Click a colour to add or remove it.
-	AutoPaletteHint: Fills itself with every paint you carry. Click a colour to add or remove it.
+	NewPalette: New palette from your paints
+	DeletePalette: Delete palette
+	EditHint: Click a colour to add or remove
+	AutoPaletteHint: Auto-filled. Click to add or remove
 	NewPaletteName: Palette
 	ConfirmDelete: Click again to delete
-	PaletteHintNew: Click for palettes
+	PaletteHintNew: Open palettes
 	RanOut: Out of {0}
-	PaintBoth: Paint blocks and walls with either tool
-	PaintBothResume: Back to one half per tool
+	PaintBoth: Paint blocks and walls
+	PaintBothResume: Paint one half per tool
 	PaintBothOn: Blocks and walls
 	PaintBothOff: One half per tool
 	NoToolToSwap: No {0} to hold
 	NewEmptyPalette: New empty palette
-	RenamePalette: Rename this palette
-	RenameHint: Enter to keep, Escape to cancel
+	RenamePalette: Rename palette
+	RenameHint: Enter to save, Esc to cancel
 	NothingToShow: No paint to choose from
 	PaintToolNeeded: Paint tool needed
 
 	Keys: {
-		MouseLeft: the left mouse button
-		MouseRight: the right mouse button
-		MouseMiddle: the middle mouse button
-		Mouse4: mouse button 4
-		Mouse5: mouse button 5
+		MouseLeft: Left Mouse
+		MouseRight: Right Mouse
+		MouseMiddle: Middle Mouse
+		Mouse4: Mouse 4
+		Mouse5: Mouse 5
 	}
 
 	Scrape: {
@@ -73,13 +73,7 @@ Configs: {
 
 		Language: {
 			Label: Language
-			Tooltip:
-				'''
-				Which language this mod's own text uses. Automatic follows the game's own setting; the rest
-				make the mod speak that language whatever the game is set to. Filipino is on the list because
-				Terraria has no Filipino setting to follow.
-				Takes effect when you save. This page redraws its own labels the next time you open it.
-				'''
+			Tooltip: Automatic follows the game's language. Applies when saved.
 		}
 
 		Headers: {
@@ -90,64 +84,47 @@ Configs: {
 
 		OpenWithRightClick: {
 			Label: Open with right click
-			Tooltip:
-				'''
-				Right clicking a paint tool opens the wheel instead of swinging it.
-				Turn this off if another mod wants right click on paint tools; the keybind still works.
-				'''
+			Tooltip: Right click a paint tool to open the wheel. The keybind always works.
 		}
 
 		OpenMode: {
 			Label: Right click behaviour
-			Tooltip: Whether the picker is held open while you choose, or left open until you are done.
+			Tooltip: Hold to choose, or click once to leave it open.
 		}
 
 		RequirePaintTool: {
 			Label: Only while holding a paint tool
-			Tooltip:
-				'''
-				Restricts the wheel and its keybinds to paint tools (and to holding blocks while the
-				Paint Sprayer is equipped).
-				'''
+			Tooltip: Only open with a paint tool in hand, or blocks with a Paint Sprayer.
 		}
 
 		PlaySounds: {
 			Label: Play sounds
-			Tooltip: Menu ticks while flicking between swatches, and a grab sound on commit.
+			Tooltip: Ticks while flicking and a sound when choosing.
 		}
 
 		Layout: {
 			Label: Picker shape
-			Tooltip:
-				'''
-				A ring of swatches around the cursor, a column of colour bands beside it, or a grid of every
-				swatch at once.
-				'''
+			Tooltip: A ring, a column, or a grid of every colour.
 		}
 
 		Appearance: {
 			Label: Sizes and cosmetics
-			Tooltip: How big the picker is, and what it draws.
+			Tooltip: Picker size and visuals.
 		}
 
 		Supply: {
 			Label: Supply readout
-			Tooltip: How a swatch shows what is left of that paint.
+			Tooltip: How swatches show paint running low.
 		}
 
 		Advanced: {
 			Label: Advanced
-			Tooltip: Painting behaviour, coatings, and the escape hatch for mod conflicts.
+			Tooltip: Painting behaviour and mod compatibility.
 		}
 
 		Presets: {
 			Label: Palettes
-			Tooltip:
-				'''
-				Saved palettes. Click the centre of the wheel or the palette name above it to open the palette board,
-				where you switch between them and change their colours. There is always one auto-filled palette
-				holding everything you are carrying.
-				'''
+			Tooltip: Saved palettes. Also editable from the wheel's centre.
 		}
 	}
 
@@ -162,101 +139,72 @@ Configs: {
 
 		ShowItemIcons: {
 			Label: Show item sprites
-			Tooltip:
-				'''
-				Draws the paint item's sprite on top of its colour. Off by default: the colour itself is
-				the thing you are picking.
-				'''
+			Tooltip: Draw the paint's item sprite on each swatch.
 		}
 
 		ShowBackgroundPanel: {
 			Label: Draw background panel
-			Tooltip:
-				'''
-				Off by default: the swatches read better straight over the world. Turn on for the standard
-				translucent Terraria panel behind them.
-				'''
+			Tooltip: Draw a panel behind the swatches.
 		}
 
 		ShowQuickKeys: {
 			Label: Show number keys on swatches
-			Tooltip:
-				'''
-				While the picker is up, the number keys pick the first ten swatches instead of the
-				hotbar. This shows which key picks which, the way the hotbar shows its own.
-				'''
+			Tooltip: Show which number key picks each swatch.
 		}
 
 		ShowStackCounts: {
 			Label: Show stack counts
-			Tooltip: How much of each paint you carry, on its swatch - where an inventory slot shows its stack.
+			Tooltip: Show how much of each paint you carry.
 		}
 
 		ShowCursorReadout: {
 			Label: Show your paint beside the cursor
-			Tooltip:
-				'''
-				A small mark by the cursor where the game shows nothing to go by: the paint a placed block gets from
-				the Paint Sprayer, the paint-both switch on a brush or roller, and what a restricted scraper takes.
-				'''
+			Tooltip: Shows Sprayer paint, paint-both and scrape mode by the cursor.
 		}
 
 		WheelRadius: {
 			Label: Wheel radius
-			Tooltip:
-				'''
-				Distance from the cursor to the swatches, in pixels. Treated as a floor: a full ring widens
-				itself as far as it must to keep the swatches from touching.
-				'''
+			Tooltip: Minimum distance from cursor to swatches. Full rings widen.
 		}
 
 		SwatchSize: {
 			Label: Swatch size
-			Tooltip: Diameter of each swatch disc, in pixels.
+			Tooltip: Swatch diameter, in pixels.
 		}
 
 		DeadZoneRadius: {
 			Label: Centre dead zone
-			Tooltip: Releasing inside this radius cancels and keeps the paint you already had.
+			Tooltip: Releasing inside this radius cancels.
 		}
 
 		MaxSwatches: {
 			Label: Swatches per ring
-			Tooltip:
-				'''
-				More than twelve stops being flickable, so twelve is the cap. Anything past that moves to
-				the next page rather than being dropped.
-				'''
+			Tooltip: Max 12. Extra paints go to the next page.
 		}
 
 		OpenAnimationTicks: {
 			Label: Open animation length
-			Tooltip:
-				'''
-				How long the wheel takes to spring out, in ticks: 60 is one second, 0 is instant.
-				Turning a page or palette takes half as long again.
-				Keep it short or the wheel feels sluggish.
-				'''
+			Tooltip: In ticks: 60 is one second, 0 is instant.
 		}
 
 		BarCellWidth: {
 			Label: Band width
-			Tooltip: Width of each colour band in the bar layout.
+			Tooltip: Width of each colour band.
 		}
 
 		BarCellHeight: {
 			Label: Band height
-			Tooltip: Height of each colour band. Taller bands are easier to hit while sweeping.
+			Tooltip: Height of each colour band.
 		}
 
 		BarSwatchesPerPage: {
 			Label: Bands per page
-			Tooltip: How many colours fit on one page of the bar before the arrows take over.
+			Tooltip: Colours per page before the arrows.
 		}
 
 		PaletteBoardSize: {
 			Label: Board size
-			Tooltip: Size of the palette board that opens from the middle of the wheel, in percent. 50, 100 and 150 keep its pixel art crisp.
+			Tooltip: In percent. 50, 100 and 150 keep it crisp.
 		}
 	}
 
@@ -265,40 +213,27 @@ Configs: {
 
 		FadeStartStack: {
 			Label: Fade starts at
-			Tooltip:
-				'''
-				Stack size at which a swatch is considered full. Below this it fades and its ring drains.
-				Counted across every slot holding that paint, so two half stacks read correctly.
-				'''
+			Tooltip: Swatches fade below this stack, counting all slots.
 		}
 
 		MinimumSwatchOpacity: {
 			Label: Minimum swatch opacity
-			Tooltip: How faint a nearly empty swatch is allowed to get.
+			Tooltip: How faint a nearly empty swatch can get.
 		}
 
 		ShowDepletionRing: {
 			Label: Low supply ring
-			Tooltip:
-				'''
-				A ring of pips around a swatch that drains as that paint runs out. It appears only once
-				the stack drops below Fade starts at, so a wheel of full stacks stays clean. Raise Fade
-				starts at above your usual stack size to see it on every swatch.
-				'''
+			Tooltip: A ring of pips that drains as a paint runs low.
 		}
 
 		DepletionRingSegments: {
 			Label: Low supply ring segments
-			Tooltip: Number of pips in the ring. Discrete segments keep it looking like pixel art.
+			Tooltip: Number of pips in the ring.
 		}
 
 		HideEmptySwatches: {
 			Label: Hide empty swatches
-			Tooltip:
-				'''
-				Off by default: an empty swatch keeps its position so the wheel's layout does not shift
-				under your hand mid-build. Turn on to drop them instead.
-				'''
+			Tooltip: Hide paints you have run out of. Off keeps the layout steady.
 		}
 	}
 
@@ -307,44 +242,27 @@ Configs: {
 
 		OverrideMode: {
 			Label: Paint override method
-			Tooltip:
-				'''
-				How the mod forces your chosen paint onto vanilla's painting code.
-				Detour is the default and never touches your inventory.
-				'''
+			Tooltip: How your choice is applied. Keep Detour unless a mod conflicts.
 		}
 
 		FallBackToAnyPaintWhenEmpty: {
 			Label: Use any paint when the choice runs out
-			Tooltip:
-				'''
-				Off by default. When your chosen paint runs dry, painting stops rather than silently
-				spending a different colour.
-				'''
+			Tooltip: When your paint runs out, use another instead of stopping.
 		}
 
 		ShowCoatingRow: {
 			Label: Show coating row
-			Tooltip: A row under the wheel for Illuminant and Echo coating, plus an off switch.
+			Tooltip: Show the Illuminant and Echo buttons.
 		}
 
 		AutoPaintPlacedTiles: {
 			Label: Paint blocks as you place them
-			Tooltip:
-				'''
-				Off by default, because it is the Paint Sprayer's job and that is an accessory you buy.
-				On, every block and wall you place is painted with your chosen colour, spending paint as
-				normal, and the Paint Sprayer icon in the builder toggles turns it off again.
-				'''
+			Tooltip: Paint blocks as you place them, like the Paint Sprayer.
 		}
 
 		SmartCoating: {
 			Label: Smart coating order
-			Tooltip:
-				'''
-				With a paint and a coating both chosen, apply whichever the target is still missing, so
-				holding the mouse on a tile lands both. Off means the coating always wins.
-				'''
+			Tooltip: Apply whichever of paint or coating the tile still lacks.
 		}
 	}
 
@@ -353,12 +271,12 @@ Configs: {
 
 		Name: {
 			Label: Name
-			Tooltip: Shown above the wheel while this palette is selected.
+			Tooltip: Shown above the wheel.
 		}
 
 		Paints: {
 			Label: Paints
-			Tooltip: Click a colour to add or remove it. The number is its place in the ring.
+			Tooltip: Click to add or remove. The number is its ring position.
 		}
 	}
 
@@ -367,17 +285,17 @@ Configs: {
 
 		Wheel: {
 			Label: Wheel
-			Tooltip: Swatches in a ring around the cursor, chosen by flicking in a direction.
+			Tooltip: A ring around the cursor. Flick to choose.
 		}
 
 		Bar: {
 			Label: Bar
-			Tooltip: Swatches stacked in a column beside the cursor, chosen by sweeping down it.
+			Tooltip: A column beside the cursor. Sweep to choose.
 		}
 
 		Grid: {
 			Label: Grid
-			Tooltip: Every swatch in rows under the cursor. Nothing is hidden, so a full palette needs no paging.
+			Tooltip: Every colour at once, no paging.
 		}
 	}
 
@@ -386,21 +304,12 @@ Configs: {
 
 		Hold: {
 			Label: Hold to open
-			Tooltip:
-				'''
-				Hold right click, flick toward a colour, release to choose. Nothing is left on screen and
-				nothing needs dismissing.
-				'''
+			Tooltip: Hold right click, flick, release.
 		}
 
 		Click: {
 			Label: Click to open
-			Tooltip:
-				'''
-				One right click leaves the picker up, no holding. Clicking a colour or a scrape option chooses it
-				and closes; coatings, palettes and the scraper button leave it open so you can set several things at
-				once. Right click again or press Escape to put it down.
-				'''
+			Tooltip: Stays open until you pick a colour or right click again.
 		}
 	}
 
@@ -409,20 +318,12 @@ Configs: {
 
 		Detour: {
 			Label: Detour (recommended)
-			Tooltip:
-				'''
-				Intercepts the vanilla lookup that both picks and consumes paint, so the colour applied
-				and the stack spent can never disagree. Your inventory is never rearranged.
-				'''
+			Tooltip: Never touches your inventory.
 		}
 
 		InventorySwap: {
 			Label: Inventory swap (fallback)
-			Tooltip:
-				'''
-				Swaps your chosen stack into the slot vanilla would pick for a fraction of one tick and
-				swaps it straight back. Use this only if another mod fights the detour.
-				'''
+			Tooltip: Briefly swaps stacks. Use only if a mod breaks Detour.
 		}
 	}
 

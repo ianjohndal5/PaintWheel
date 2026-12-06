@@ -14,45 +14,45 @@ Keybinds: {
 
 UI: {
 	AutoPreset: Wszystko, co masz
-	CoatingOff: Kliknij ponownie, aby ją zdjąć
+	CoatingOff: Kliknij, by zdjąć
 	NoPaint: Stawiaj bloki bez farby
 	NoPaintResume: Znowu maluj bloki
 	NoPaintOn: Bez farby
 	NoPaintOff: Malowane
-	ScrollHint: Przewiń lub kliknij strzałki, by zobaczyć więcej farb
-	PaletteHint: Kliknij, by zmienić paletę
-	PaletteScrollHint: Przewiń lub kliknij nazwę, by zmienić paletę
+	ScrollHint: Przewiń, by zobaczyć więcej farb
+	PaletteHint: Zmień paletę
+	PaletteScrollHint: Przewiń, by zmienić paletę
 	Empty: brak
 	NoPaints: Nie wczytano żadnych farb
-	NoAutoPaint: Bloki nie są malowane bez automatycznego malowania
-	SlotPickPaint: Naciśnij {0}, aby wybrać tę farbę
-	SlotPickCoating: Naciśnij {0}, aby wybrać tę powłokę
+	NoAutoPaint: Stawiane bloki zostają bez farby
+	SlotPickPaint: "{0}: wybierz"
+	SlotPickCoating: "{0}: wybierz"
 	Disabled: Paint Wheel napotkał błąd i przestał nakładać twoją farbę. Szczegóły są w client.log.
-	NewPalette: Nowa paleta z tego, co masz
-	DeletePalette: Usuń tę paletę
-	EditHint: Kliknij kolor, aby go dodać lub usunąć.
-	AutoPaletteHint: Wypełnia się każdą farbą, którą masz. Kliknij kolor, aby go dodać lub usunąć.
+	NewPalette: Nowa paleta z twoich farb
+	DeletePalette: Usuń paletę
+	EditHint: Kliknij kolor, by dodać lub usunąć
+	AutoPaletteHint: Wypełnia się sama. Kliknij, by dodać lub usunąć
 	NewPaletteName: Paleta
 	ConfirmDelete: Kliknij ponownie, by usunąć
-	PaletteHintNew: Kliknij, by zobaczyć palety
+	PaletteHintNew: Otwórz palety
 	RanOut: Brak: {0}
-	PaintBoth: Maluj bloki i ściany dowolnym narzędziem
-	PaintBothResume: Wróć do jednej połowy na narzędzie
+	PaintBoth: Maluj bloki i ściany
+	PaintBothResume: Maluj jedną połowę na narzędzie
 	PaintBothOn: Bloki i ściany
 	PaintBothOff: Jedna połowa na narzędzie
 	NoToolToSwap: Brak: {0}
 	NewEmptyPalette: Nowa pusta paleta
-	RenamePalette: Zmień nazwę tej palety
+	RenamePalette: Zmień nazwę palety
 	RenameHint: Enter zapisuje, Esc anuluje
 	NothingToShow: Brak farby do wyboru
 	PaintToolNeeded: Potrzebne narzędzie do malowania
 
 	Keys: {
-		MouseLeft: lewy przycisk myszy
-		MouseRight: prawy przycisk myszy
-		MouseMiddle: środkowy przycisk myszy
-		Mouse4: przycisk myszy 4
-		Mouse5: przycisk myszy 5
+		MouseLeft: Lewy przycisk myszy
+		MouseRight: Prawy przycisk myszy
+		MouseMiddle: Środkowy przycisk myszy
+		Mouse4: Przycisk myszy 4
+		Mouse5: Przycisk myszy 5
 	}
 
 	Scrape: {
@@ -73,13 +73,7 @@ Configs: {
 
 		Language: {
 			Label: Język
-			Tooltip:
-				'''
-				Język tekstów tego moda. Automatycznie oznacza ustawienie gry; pozostałe sprawiają, że mod mówi
-				w danym języku niezależnie od gry. Filipiński jest na liście, bo Terraria nie ma takiego
-				ustawienia języka.
-				Działa po zapisaniu. Ta strona odświeży własne napisy przy następnym otwarciu.
-				'''
+			Tooltip: Automatycznie używa języka gry. Działa po zapisaniu.
 		}
 
 		Headers: {
@@ -90,60 +84,47 @@ Configs: {
 
 		OpenWithRightClick: {
 			Label: Otwieraj prawym przyciskiem
-			Tooltip:
-				'''
-				Prawy przycisk z narzędziem malarskim otwiera koło zamiast go użyć.
-				Wyłącz, jeśli inny mod potrzebuje prawego przycisku; skrót klawiszowy nadal działa.
-				'''
+			Tooltip: Prawy przycisk z narzędziem malarskim otwiera koło. Skrót klawiszowy działa zawsze.
 		}
 
 		OpenMode: {
 			Label: Zachowanie prawego przycisku
-			Tooltip: Czy wybierak jest otwarty tylko po przytrzymaniu, czy zostaje aż skończysz.
+			Tooltip: Przytrzymaj, by wybrać, lub kliknij raz, by wybierak został otwarty.
 		}
 
 		RequirePaintTool: {
 			Label: Tylko z narzędziem malarskim
-			Tooltip:
-				'''
-				Ogranicza koło i jego skróty do narzędzi malarskich (oraz do bloków w ręce, gdy masz
-				założony rozpylacz farby).
-				'''
+			Tooltip: Tylko z narzędziem malarskim w ręce albo z blokami, gdy masz rozpylacz farby.
 		}
 
 		PlaySounds: {
 			Label: Odtwarzaj dźwięki
-			Tooltip: Cichy tik przy przechodzeniu między kolorami i dźwięk przy zatwierdzeniu.
+			Tooltip: Tik przy przesuwaniu i dźwięk przy wyborze.
 		}
 
 		Layout: {
 			Label: Kształt wybieraka
-			Tooltip: Pierścień kolorów wokół kursora, kolumna pasków obok niego albo siatka ze wszystkimi kolorami naraz.
+			Tooltip: Pierścień, kolumna albo siatka wszystkich kolorów.
 		}
 
 		Appearance: {
 			Label: Rozmiary i wygląd
-			Tooltip: Jak duży jest wybierak i co rysuje.
+			Tooltip: Rozmiar i wygląd wybieraka.
 		}
 
 		Supply: {
 			Label: Wskaźnik zapasu
-			Tooltip: Jak kolor pokazuje, ile zostało tej farby.
+			Tooltip: Jak kolory pokazują kończącą się farbę.
 		}
 
 		Advanced: {
 			Label: Zaawansowane
-			Tooltip: Zachowanie malowania, powłoki i awaryjne wyjście przy konfliktach modów.
+			Tooltip: Zachowanie malowania i zgodność z modami.
 		}
 
 		Presets: {
 			Label: Palety
-			Tooltip:
-				'''
-				Zapisane palety. Kliknij środek koła lub nazwę palety nad nim, aby otworzyć tablicę palet, gdzie
-				przełączasz się między nimi i zmieniasz ich kolory. Zawsze jest jedna paleta, która sama wypełnia się
-				wszystkim, co niesiesz.
-				'''
+			Tooltip: Zapisane palety. Można je też edytować ze środka koła.
 		}
 	}
 
@@ -158,97 +139,72 @@ Configs: {
 
 		ShowItemIcons: {
 			Label: Pokaż ikony przedmiotów
-			Tooltip: Rysuje puszkę farby na jej kolorze. Domyślnie wyłączone: wybierasz przecież sam kolor.
+			Tooltip: Rysuje puszkę farby na każdym kolorze.
 		}
 
 		ShowBackgroundPanel: {
 			Label: Rysuj panel tła
-			Tooltip:
-				'''
-				Domyślnie wyłączone: kolory czyta się lepiej wprost na tle świata. Włącz, by mieć za nimi
-				zwykły półprzezroczysty panel Terrarii.
-				'''
+			Tooltip: Rysuje panel za kolorami.
 		}
 
 		ShowQuickKeys: {
 			Label: Pokazuj klawisze cyfr na kolorach
-			Tooltip:
-				'''
-				Gdy koło jest otwarte, klawisze cyfr wybierają pierwsze dziesięć kolorów zamiast
-				paska szybkiego dostępu. To pokazuje, który klawisz co wybiera, tak jak pasek pokazuje swoje.
-				'''
+			Tooltip: Pokazuje, który klawisz cyfry wybiera dany kolor.
 		}
 
 		ShowStackCounts: {
 			Label: Pokazuj liczbę sztuk
-			Tooltip: Ile masz każdej farby, na jej kolorze - tam, gdzie miejsce w ekwipunku pokazuje swój stos.
+			Tooltip: Pokazuje, ile masz każdej farby.
 		}
 
 		ShowCursorReadout: {
 			Label: Pokazuj farbę obok kursora
-			Tooltip:
-				'''
-				Mały znak przy kursorze tam, gdzie gra nic nie pokazuje: farba, którą stawiany blok dostaje z
-				rozpylacza, przełącznik bloków i ścian na pędzlu lub wałku oraz to, co zdejmuje skrobaczka.
-				'''
+			Tooltip: Przy kursorze: farba rozpylacza, malowanie bloków i ścian, tryb skrobaka.
 		}
 
 		WheelRadius: {
 			Label: Promień koła
-			Tooltip:
-				'''
-				Odległość kursora od kolorów, w pikselach. Traktowana jako minimum: pełny pierścień
-				poszerza się tak, by kolory się nie stykały.
-				'''
+			Tooltip: Minimalna odległość kursora od kolorów. Pełny pierścień się poszerza.
 		}
 
 		SwatchSize: {
 			Label: Wielkość kolorów
-			Tooltip: Średnica każdego kółka koloru, w pikselach.
+			Tooltip: Średnica kółka koloru, w pikselach.
 		}
 
 		DeadZoneRadius: {
 			Label: Martwa strefa na środku
-			Tooltip: Puszczenie w tym promieniu anuluje i zostawia farbę, którą już miałeś.
+			Tooltip: Puszczenie w tym promieniu anuluje.
 		}
 
 		MaxSwatches: {
 			Label: Kolorów w pierścieniu
-			Tooltip:
-				'''
-				Powyżej dwunastu ruch przestaje być celny, więc dwanaście to granica. Reszta trafia na
-				następną stronę, zamiast zniknąć.
-				'''
+			Tooltip: Maks. 12. Reszta farb trafia na następną stronę.
 		}
 
 		OpenAnimationTicks: {
 			Label: Długość animacji otwarcia
-			Tooltip:
-				'''
-				Jak długo koło się rozwija, w tickach: 60 to jedna sekunda, 0 to natychmiast.
-				Zmiana strony lub palety trwa o połowę dłużej.
-				Trzymaj krótko, bo inaczej wydaje się ociężałe.
-				'''
+			Tooltip: W tickach: 60 to jedna sekunda, 0 to natychmiast.
 		}
 
 		BarCellWidth: {
 			Label: Szerokość pasków
-			Tooltip: Szerokość każdego paska koloru w widoku paska.
+			Tooltip: Szerokość każdego paska koloru.
 		}
 
 		BarCellHeight: {
 			Label: Wysokość pasków
-			Tooltip: Wysokość każdego paska. W wyższe paski łatwiej trafić przy przeciąganiu.
+			Tooltip: Wysokość każdego paska koloru.
 		}
 
 		BarSwatchesPerPage: {
 			Label: Pasków na stronę
-			Tooltip: Ile kolorów mieści się na jednej stronie paska, zanim wejdą strzałki.
+			Tooltip: Kolorów na stronę, zanim pojawią się strzałki.
 		}
 
 		PaletteBoardSize: {
 			Label: Rozmiar tablicy
-			Tooltip: Rozmiar tablicy palet otwieranej ze środka koła, w procentach. Przy 50, 100 i 150 jej pikselowa grafika pozostaje ostra.
+			Tooltip: W procentach. Przy 50, 100 i 150 jest ostra.
 		}
 	}
 
@@ -257,11 +213,7 @@ Configs: {
 
 		FadeStartStack: {
 			Label: Zaczyna blaknąć przy
-			Tooltip:
-				'''
-				Wielkość stosu, od której kolor uchodzi za pełny. Poniżej blaknie, a jego pierścień się
-				opróżnia. Liczone ze wszystkich pól, więc dwa pół stosy wychodzą poprawnie.
-				'''
+			Tooltip: Kolory blakną poniżej tego stosu, licząc wszystkie pola.
 		}
 
 		MinimumSwatchOpacity: {
@@ -271,27 +223,17 @@ Configs: {
 
 		ShowDepletionRing: {
 			Label: Pierścień niskiego zapasu
-			Tooltip:
-				'''
-				Pierścień kropek wokół koloru, który opróżnia się w miarę zużywania farby. Pojawia się
-				dopiero, gdy stos spadnie poniżej wartości Zaczyna blaknąć przy, żeby koło pełnych stosów
-				pozostało czytelne. Podnieś tę wartość powyżej swoich zwykłych stosów, by widzieć go
-				wszędzie.
-				'''
+			Tooltip: Pierścień kropek, który opróżnia się, gdy farby ubywa.
 		}
 
 		DepletionRingSegments: {
 			Label: Kropki pierścienia
-			Tooltip: Liczba kropek w pierścieniu. Osobne kropki pasują do stylu pixel art.
+			Tooltip: Liczba kropek w pierścieniu.
 		}
 
 		HideEmptySwatches: {
 			Label: Ukryj puste kolory
-			Tooltip:
-				'''
-				Domyślnie wyłączone: pusty kolor zachowuje miejsce, żeby koło nie przesuwało się pod ręką
-				w trakcie budowania. Włącz, by je usuwać.
-				'''
+			Tooltip: Ukrywa farby, które się skończyły. Wyłączone zachowuje układ.
 		}
 	}
 
@@ -300,44 +242,27 @@ Configs: {
 
 		OverrideMode: {
 			Label: Sposób wyboru farby
-			Tooltip:
-				'''
-				Jak mod narzuca twój kolor kodowi malowania w grze.
-				Przekierowanie jest domyślne i nigdy nie rusza ekwipunku.
-				'''
+			Tooltip: Jak nakładany jest twój wybór. Zostaw Przekierowanie, chyba że mod koliduje.
 		}
 
 		FallBackToAnyPaintWhenEmpty: {
 			Label: Użyj innej farby, gdy zabraknie
-			Tooltip:
-				'''
-				Domyślnie wyłączone. Gdy wybrana farba się kończy, malowanie ustaje, zamiast po cichu
-				zużywać inny kolor.
-				'''
+			Tooltip: Gdy farba się skończy, użyj innej zamiast przerywać.
 		}
 
 		ShowCoatingRow: {
 			Label: Pokaż rząd powłok
-			Tooltip: Rząd pod kołem na powłokę Świetlistą i Echo, plus przycisk wyłączenia.
+			Tooltip: Pokazuje przyciski powłoki Świetlistej i Echo.
 		}
 
 		AutoPaintPlacedTiles: {
 			Label: Maluj bloki przy stawianiu
-			Tooltip:
-				'''
-				Domyślnie wyłączone, bo to zadanie rozpylacza farby, a ten jest akcesorium do kupienia.
-				Włączone sprawia, że każdy stawiany blok i ściana dostaje twój kolor i zużywa farbę jak
-				zwykle; ikona rozpylacza w opcjach budowania wyłącza to z powrotem.
-				'''
+			Tooltip: Maluje bloki przy stawianiu, jak rozpylacz farby.
 		}
 
 		SmartCoating: {
 			Label: Mądra kolejność powłoki
-			Tooltip:
-				'''
-				Gdy wybrano i kolor, i powłokę, nakładane jest to, czego celowi brakuje, więc trzymanie
-				przycisku załatwia oba. Wyłączone oznacza, że powłoka zawsze idzie pierwsza.
-				'''
+			Tooltip: Nakłada farbę lub powłokę, zależnie od tego, czego brakuje.
 		}
 	}
 
@@ -346,12 +271,12 @@ Configs: {
 
 		Name: {
 			Label: Nazwa
-			Tooltip: Pokazywana nad kołem, gdy ta paleta jest wybrana.
+			Tooltip: Pokazywana nad kołem.
 		}
 
 		Paints: {
 			Label: Farby
-			Tooltip: Kliknij kolor, by go dodać lub usunąć. Liczba to jego miejsce w pierścieniu.
+			Tooltip: Kliknij, by dodać lub usunąć. Liczba to miejsce w pierścieniu.
 		}
 	}
 
@@ -360,17 +285,17 @@ Configs: {
 
 		Wheel: {
 			Label: Koło
-			Tooltip: Kolory w pierścieniu wokół kursora, wybierane ruchem w ich stronę.
+			Tooltip: Pierścień wokół kursora. Wybierz ruchem.
 		}
 
 		Bar: {
 			Label: Pasek
-			Tooltip: Kolory w kolumnie obok kursora, wybierane przesunięciem wzdłuż niej.
+			Tooltip: Kolumna obok kursora. Wybierz przesunięciem.
 		}
 
 		Grid: {
 			Label: Siatka
-			Tooltip: Wszystkie kolory w rzędach pod kursorem. Nic nie jest ukryte, więc pełna paleta nie potrzebuje stron.
+			Tooltip: Wszystkie kolory naraz, bez stron.
 		}
 	}
 
@@ -379,21 +304,12 @@ Configs: {
 
 		Hold: {
 			Label: Przytrzymaj, by otworzyć
-			Tooltip:
-				'''
-				Przytrzymaj prawy przycisk, przesuń w stronę koloru, puść, by wybrać. Nic nie zostaje na
-				ekranie i niczego nie trzeba zamykać.
-				'''
+			Tooltip: Przytrzymaj prawy przycisk, przesuń, puść.
 		}
 
 		Click: {
 			Label: Kliknij, by otworzyć
-			Tooltip:
-				'''
-				Jedno kliknięcie prawym zostawia wybierak otwarty, bez trzymania. Kliknięcie koloru lub opcji
-				skrobania wybiera ją i zamyka; powłoki, palety i przycisk skrobaka zostawiają go otwartym, byś
-				ustawił kilka rzeczy naraz. Prawy przycisk ponownie albo Esc zamyka go.
-				'''
+			Tooltip: Zostaje otwarty, aż wybierzesz kolor lub znów klikniesz prawym.
 		}
 	}
 
@@ -402,20 +318,12 @@ Configs: {
 
 		Detour: {
 			Label: Przekierowanie (zalecane)
-			Tooltip:
-				'''
-				Przechwytuje wyszukiwanie gry, które wybiera i zużywa farbę, więc nałożony kolor i zużyty
-				stos nigdy się nie rozjadą. Ekwipunek nie jest nigdy przestawiany.
-				'''
+			Tooltip: Nigdy nie rusza ekwipunku.
 		}
 
 		InventorySwap: {
 			Label: Zamiana w ekwipunku (awaryjnie)
-			Tooltip:
-				'''
-				Przekłada twój stos na pole, które wybrałaby gra, na ułamek ticka i od razu odkłada z
-				powrotem. Używaj tylko wtedy, gdy inny mod przeszkadza przekierowaniu.
-				'''
+			Tooltip: Na chwilę zamienia stosy. Używaj tylko, gdy mod psuje Przekierowanie.
 		}
 	}
 
