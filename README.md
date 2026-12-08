@@ -111,23 +111,6 @@ language. Filipino is chosen in the config, since Terraria has no Filipino setti
 - **"Paint Wheel hit an error…":** the mod switched its hook off. Details are in `client.log`;
   switching to *Inventory swap* may help.
 
-## Building from source
-
-Clone into exactly `ModSources/PaintWheel`, because the project imports `../tModLoader.targets`.
-`build.txt` isn't tracked, so create it:
-
-```
-displayName = Paint Wheel
-author = SugarDark
-version = 1.2.4
-side = Client
-
-buildIgnore = README.md, tools/*, Properties/*
-```
-
-Then build from **Mod Sources** in game. Before a release, run `python3 tools/checkloc.py` to check
-the translations.
-
 ## License
 
 [Mozilla Public License 2.0](LICENSE). Copyright (c) 2026 Ian Dal (SugarDark)
